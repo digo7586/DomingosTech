@@ -8,8 +8,8 @@ section {
     min-height: 640px;
     width: 100%;
     background-image:
-        radial-gradient(ellipse at 72% 18%, rgba(14, 163, 113, .14), transparent 55%),
-        linear-gradient(180deg, #ffffff 0%, #e7f5ee 100%);
+        radial-gradient(ellipse at 72% 18%, rgba(15, 92, 99, .12), transparent 55%),
+        linear-gradient(180deg, #ffffff 0%, #F0EEE9 100%);
     background-size: cover;
     background-position: center;
     display: flex;
@@ -28,7 +28,7 @@ section {
     line-height: 1.1;
     margin: 0 0 8px;
     text-transform: uppercase;
-    color: var(--ink);
+    color: var(--forest);
 }
 
 .home-text h3 {
@@ -41,6 +41,7 @@ section {
 
 .home-text h3 .destaque {
     font-weight: 500;
+    color: var(--accent);
 }
 
 .home-lead {

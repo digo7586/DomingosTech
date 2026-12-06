@@ -7,18 +7,25 @@
 }
 
 :root {
-    --green: #0ea371;
-    --green-dark: #052e21;
-    --green-soft: #e7f5ee;
-    --bg: #f4f7f4;
+    /* Paleta 2026 — claro editorial: Cloud Dancer + teal + laranja */
+    --teal: #0F5C63;
+    --teal-dark: #0A454B;
+    --teal-soft: #E3EDEF;
+    --forest: #123524;
+    --accent: #E65C00;
+    --accent-dark: #C24E00;
+    --bg: #F0EEE9;
     --surface: #ffffff;
-    --ink: #101828;
+    --ink: #111827;
     --muted: #475467;
-    --line: #e4e7e4;
-    --gradient: linear-gradient(135deg, #0ea371, #0b7a57);
+    --line: #E0DCD2;
+    --gradient: linear-gradient(135deg, #0F5C63, #0A454B);
     --fonte: 'Poppins';
     /* aliases kept so older rules still render in-theme */
-    --gold: var(--green);
+    --green: var(--teal);
+    --green-dark: var(--forest);
+    --green-soft: var(--teal-soft);
+    --gold: var(--teal);
     --black: var(--ink);
     --white: #ffffff;
     --gray: var(--muted);
@@ -83,7 +90,7 @@ li, a {
 }
 
 .btn:hover {
-    background-color: #0b7a57;
+    background-color: #0A454B;
     color: #fff;
     transform: translateY(-2px);
 }
@@ -96,7 +103,7 @@ li, a {
 
 .btn-ghost:hover {
     background-color: var(--green-soft);
-    color: #0b7a57;
+    color: #0A454B;
     transform: translateY(-2px);
 }
 

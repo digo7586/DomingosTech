@@ -22,7 +22,7 @@ section {
 #projects .main-text h3 {
     font-size: 2.5rem;
     font-weight: 700;
-    color: var(--ink);
+    color: var(--forest);
 }
 
 #projects .cards {
@@ -88,7 +88,7 @@ section {
 
 .tech-tag {
     background: var(--green-soft);
-    color: #0b7a57;
+    color: #0A454B;
     font-size: .8rem;
     font-weight: 600;
     padding: .35rem .8rem;
