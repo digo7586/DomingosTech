@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Topo do site OnyxWolf, mentoria de trading">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F5EF"/>
+      <stop offset="1" stop-color="#EDF3EC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="1120" cy="90" r="120" fill="#00A651" opacity="0.08"/>
+  <circle cx="90" cy="680" r="100" fill="#C9A227" opacity="0.12"/>
+  <!-- texto do hero -->
+  <text x="80" y="225" font-family="Verdana, Geneva, sans-serif" font-size="23" font-weight="700" letter-spacing="4" fill="#00A651">MENTORIA • TRADING</text>
+  <text x="80" y="305" font-family="Verdana, Geneva, sans-serif" font-size="54" font-weight="700" fill="#0E241A">Aprenda a operar</text>
+  <text x="80" y="368" font-family="Verdana, Geneva, sans-serif" font-size="54" font-weight="700" fill="#0E241A">no mercado com</text>
+  <text x="80" y="431" font-family="Verdana, Geneva, sans-serif" font-size="54" font-weight="700" fill="#00A651">método e disciplina</text>
+  <text x="80" y="490" font-family="Verdana, Geneva, sans-serif" font-size="25" fill="#5A6B60">Mentoria semanal, sinais diários e sala de sinais.</text>
+  <rect x="80" y="525" width="330" height="62" rx="31" fill="#00A651"/>
+  <text x="245" y="565" font-family="Verdana, Geneva, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">QUERO COMEÇAR AGORA</text>
+  <text x="80" y="635" font-family="Verdana, Geneva, sans-serif" font-size="23" fill="#8A7A3B">de R$ 497,00 por 12x de R$ 9,70</text>
+  <!-- gráfico de velas -->
+  <g transform="translate(790 150)">
+    <rect x="0" y="0" width="330" height="420" rx="24" fill="#FFFFFF" stroke="#E3E7E0" stroke-width="2"/>
+    <g stroke="#E3E7E0" stroke-width="1">
+      <line x1="24" y1="105" x2="306" y2="105"/>
+      <line x1="24" y1="210" x2="306" y2="210"/>
+      <line x1="24" y1="315" x2="306" y2="315"/>
+    </g>
+    <g stroke-width="5" stroke-linecap="round">
+      <line x1="60" y1="270" x2="60" y2="360" stroke="#00A651"/>
+      <line x1="110" y1="210" x2="110" y2="300" stroke="#E5484D"/>
+      <line x1="160" y1="160" x2="160" y2="250" stroke="#00A651"/>
+      <line x1="210" y1="120" x2="210" y2="210" stroke="#00A651"/>
+      <line x1="260" y1="180" x2="260" y2="270" stroke="#E5484D"/>
+    </g>
+    <g>
+      <rect x="46" y="290" width="28" height="55" rx="5" fill="#00A651"/>
+      <rect x="96" y="230" width="28" height="50" rx="5" fill="#E5484D"/>
+      <rect x="146" y="180" width="28" height="55" rx="5" fill="#00A651"/>
+      <rect x="196" y="140" width="28" height="55" rx="5" fill="#00A651"/>
+      <rect x="246" y="200" width="28" height="50" rx="5" fill="#E5484D"/>
+    </g>
+    <polyline points="60,300 110,255 160,205 210,165 260,225" fill="none" stroke="#C9A227" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="210" cy="165" r="8" fill="#C9A227"/>
+    <text x="24" y="50" font-family="Verdana, Geneva, sans-serif" font-size="22" font-weight="700" fill="#0E241A">ONYXWOLF</text>
+    <text x="306" y="50" font-family="Verdana, Geneva, sans-serif" font-size="20" font-weight="700" fill="#00A651" text-anchor="end">+ AO VIVO</text>
+  </g>
+</svg>

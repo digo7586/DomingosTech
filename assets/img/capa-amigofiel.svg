@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Topo do site Amigo Fiel Petshop">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF8F0"/>
+      <stop offset="1" stop-color="#FDEEDD"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="1120" cy="100" r="120" fill="#E06A1A" opacity="0.08"/>
+  <circle cx="90" cy="670" r="100" fill="#2E7D5B" opacity="0.10"/>
+  <!-- patinhas decorativas -->
+  <g fill="#E06A1A" opacity="0.16">
+    <g transform="translate(700 620) rotate(-15)">
+      <ellipse cx="0" cy="0" rx="26" ry="20"/>
+      <circle cx="-24" cy="-26" r="10"/><circle cx="-8" cy="-34" r="10"/><circle cx="10" cy="-34" r="10"/><circle cx="26" cy="-26" r="10"/>
+    </g>
+    <g transform="translate(1080 560) rotate(20) scale(0.7)">
+      <ellipse cx="0" cy="0" rx="26" ry="20"/>
+      <circle cx="-24" cy="-26" r="10"/><circle cx="-8" cy="-34" r="10"/><circle cx="10" cy="-34" r="10"/><circle cx="26" cy="-26" r="10"/>
+    </g>
+  </g>
+  <!-- texto do hero -->
+  <text x="80" y="225" font-family="Verdana, Geneva, sans-serif" font-size="23" font-weight="700" letter-spacing="4" fill="#E06A1A">PETSHOP • BANHO E TOSA</text>
+  <text x="80" y="305" font-family="Verdana, Geneva, sans-serif" font-size="54" font-weight="700" fill="#2B2118">Seu pet limpo,</text>
+  <text x="80" y="368" font-family="Verdana, Geneva, sans-serif" font-size="54" font-weight="700" fill="#2B2118">cheiroso e feliz —</text>
+  <text x="80" y="431" font-family="Verdana, Geneva, sans-serif" font-size="54" font-weight="700" fill="#E06A1A">sem estresse</text>
+  <text x="80" y="490" font-family="Verdana, Geneva, sans-serif" font-size="25" fill="#8A7A6B">Agende em 1 minuto pelo WhatsApp.</text>
+  <rect x="80" y="525" width="330" height="62" rx="31" fill="#E06A1A"/>
+  <text x="245" y="565" font-family="Verdana, Geneva, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">Agendar pelo WhatsApp</text>
+  <text x="80" y="635" font-family="Verdana, Geneva, sans-serif" font-size="23" fill="#2E7D5B">+10 anos • Atendimento com carinho</text>
+  <!-- cachorro -->
+  <g transform="translate(830 170)">
+    <circle cx="140" cy="330" r="150" fill="#FFFFFF" opacity="0.75"/>
+    <ellipse cx="55" cy="150" rx="42" ry="95" fill="#D98A4B" transform="rotate(18 55 150)"/>
+    <ellipse cx="225" cy="150" rx="42" ry="95" fill="#D98A4B" transform="rotate(-18 225 150)"/>
+    <circle cx="140" cy="215" r="118" fill="#F2C184"/>
+    <ellipse cx="140" cy="265" rx="62" ry="48" fill="#FFF3E0"/>
+    <ellipse cx="140" cy="248" rx="24" ry="17" fill="#2B2118"/>
+    <line x1="140" y1="265" x2="140" y2="282" stroke="#2B2118" stroke-width="4" stroke-linecap="round"/>
+    <path d="M140 282 q-18 16 -34 2 M140 282 q18 16 34 2" stroke="#2B2118" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <circle cx="92" cy="195" r="13" fill="#2B2118"/>
+    <circle cx="188" cy="195" r="13" fill="#2B2118"/>
+    <circle cx="96" cy="191" r="4" fill="#FFFFFF"/>
+    <circle cx="192" cy="191" r="4" fill="#FFFFFF"/>
+    <circle cx="72" cy="245" r="12" fill="#E06A1A" opacity="0.35"/>
+    <circle cx="208" cy="245" r="12" fill="#E06A1A" opacity="0.35"/>
+  </g>
+</svg>
