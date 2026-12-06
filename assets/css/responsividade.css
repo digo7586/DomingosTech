@@ -38,9 +38,6 @@
     .home-stats {
         justify-content: center;
     }
-    .home-photo-frame {
-        max-width: 320px;
-    }
     .home {
         padding-top: 9rem;
     }
@@ -149,10 +146,6 @@
     }
     .home-stat strong {
         font-size: 1.5rem;
-    }
-    .home-availability {
-        font-size: .8rem;
-        padding: .6rem 1rem;
     }
     .contact-actions .btn {
         width: 100%;
