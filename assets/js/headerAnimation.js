@@ -41,19 +41,23 @@ window.onscroll = () => {
 
 // Função para mostrar a navegação com rolagem
 function showNavOnScroll() {
+    const nav = document.querySelector("#navigation");
+    if (!nav) return;
     if (scrollY > 0) {
-        document.querySelector("#navigation").classList.add("scroll");
+        nav.classList.add("scroll");
     } else {
-        document.querySelector("#navigation").classList.remove("scroll");
+        nav.classList.remove("scroll");
     }
 }
 
 // Função para mostrar o botão do WhatsApp ao rolar
 function showButtonWhatsappOnScroll() {
+    const btn = document.querySelector("#buttonWhatsapp");
+    if (!btn) return;
     if (scrollY > 200) {
-        document.querySelector("#buttonWhatsapp").classList.add("show");
+        btn.classList.add("show");
     } else {
-        document.querySelector("#buttonWhatsapp").classList.remove("show");
+        btn.classList.remove("show");
     }
 }
 

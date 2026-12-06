@@ -17,20 +17,20 @@
 }
 
 @media (max-width: 1072px) {
-    .services-content { 
-        grid-template-columns: repeat(auto-fit, minmax(300px, auto)); 
+    .services-content {
+        grid-template-columns: repeat(auto-fit, minmax(300px, auto));
     }
 }
 
 @media (max-width: 1008px) {
-    .services-content { 
+    .services-content {
         grid-template-columns: repeat(auto-fit, minmax(280px, auto));
     }
 }
 
 @media (max-width: 944px) {
     .services-content {
-        grid-template-columns: repeat(auto-fit, minmax(270px, auto)); 
+        grid-template-columns: repeat(auto-fit, minmax(270px, auto));
     }
 }
 
@@ -43,6 +43,7 @@
 @media (max-width: 920px) {
     .about {
         grid-template-columns: 1fr;
+        gap: 2.5rem;
     }
     .about-img {
         text-align: center;
@@ -51,13 +52,12 @@
     .about-img img {
         width: 100%;
         height: auto;
-        max-width: 100%;
+        max-width: 18rem;
     }
     .contact {
         grid-template-columns: 1fr;
     }
 }
-
 
 @media (max-width: 480px) {
     #menu-icon {
@@ -71,7 +71,8 @@
         left: 0;
         display: flex;
         flex-direction: column;
-        background: #131216;
+        background: #ffffff;
+        box-shadow: 0 12px 30px rgba(16, 24, 40, .12);
         text-align: left;
         transition: all .45s ease;
     }
@@ -80,70 +81,67 @@
         margin: 17px;
         font-size: 20px;
         transition: all .45s ease;
-        color: var(--gray);
+        color: var(--muted);
     }
     .navlist a:hover {
-        color: var(--gold);
+        color: var(--green);
     }
     .navlist a.active {
-        color: var(--gray);
+        color: var(--green);
     }
-   
+
     .navlist.open {
         top: 100%;
     }
-   
 }
 
-@media(max-width:480px) {
+@media (max-width: 480px) {
+    header {
+        width: 100vw;
+    }
 
-header {
-width: 100vw;
-}
-    
     .logo {
-        font-size: .8rem;
+        font-size: 1.1rem;
     }
     .home-text h1 {
         font-size: 2rem;
     }
-.home-text span {
-font-size
+    .home-text h3 {
+        font-size: 1.6rem;
+    }
+    .home-lead {
+        font-size: 1rem;
+    }
     .home {
         height: 100vh;
     }
 
     #projects .image img {
         width: 100%;
-        
-        margin-top: 4rem;
-      }
-    
+        margin-top: 0;
+    }
+
+    #servic .content {
+        padding-block: 4rem;
+    }
 }
 
-
-@media(max-width:768px) {
-    
+@media (max-width: 768px) {
     .logo {
         font-size: 1.4rem;
     }
     .home-text h1 {
         font-size: 2.5rem;
     }
-.home-text span {
-font-size: 1.6rem;
-}
+    .home-text h3 {
+        font-size: 1.8rem;
+    }
     .home {
         height: 100vh;
     }
 
     #projects .image img {
         width: 100%;
-        
-        margin-top: 4rem;
-      }
-    
+        margin-top: 0;
+    }
 }
-
-
-

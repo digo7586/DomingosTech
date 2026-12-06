@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Pizza artesanal em fundo claro e quente">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9E6"/>
+      <stop offset="1" stop-color="#FFE3B3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="1080" cy="120" r="170" fill="#FFD166" opacity="0.45"/>
+  <circle cx="110" cy="600" r="150" fill="#FFB703" opacity="0.25"/>
+  <circle cx="150" cy="130" r="9" fill="#D94F3D"/>
+  <circle cx="1050" cy="600" r="9" fill="#2E9E5B"/>
+  <circle cx="1120" cy="420" r="7" fill="#D94F3D"/>
+  <circle cx="90" cy="380" r="7" fill="#2E9E5B"/>
+  <!-- steam -->
+  <g stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M520 150 q20 -28 0 -56 q-20 -28 0 -56"/>
+    <path d="M600 140 q20 -28 0 -56 q-20 -28 0 -56"/>
+    <path d="M680 150 q20 -28 0 -56 q-20 -28 0 -56"/>
+  </g>
+  <!-- plate -->
+  <ellipse cx="600" cy="610" rx="300" ry="34" fill="#FFFFFF" opacity="0.75"/>
+  <!-- whole pizza -->
+  <circle cx="600" cy="400" r="215" fill="#E8A94C"/>
+  <circle cx="600" cy="400" r="185" fill="#FFC93C"/>
+  <circle cx="600" cy="400" r="185" fill="none" stroke="#E8A94C" stroke-width="6" opacity="0.5"/>
+  <!-- pepperoni -->
+  <g fill="#D94F3D">
+    <circle cx="500" cy="320" r="30"/>
+    <circle cx="700" cy="320" r="30"/>
+    <circle cx="600" cy="400" r="32"/>
+    <circle cx="490" cy="470" r="28"/>
+    <circle cx="710" cy="470" r="28"/>
+    <circle cx="600" cy="280" r="24"/>
+  </g>
+  <g fill="#B83A2B" opacity="0.55">
+    <circle cx="508" cy="312" r="9"/>
+    <circle cx="708" cy="312" r="9"/>
+    <circle cx="608" cy="392" r="9"/>
+    <circle cx="498" cy="462" r="8"/>
+    <circle cx="718" cy="462" r="8"/>
+  </g>
+  <!-- basil -->
+  <g fill="#2E9E5B">
+    <ellipse cx="560" cy="350" rx="26" ry="12" transform="rotate(-30 560 350)"/>
+    <ellipse cx="660" cy="440" rx="26" ry="12" transform="rotate(25 660 440)"/>
+    <ellipse cx="540" cy="430" rx="22" ry="10" transform="rotate(40 540 430)"/>
+  </g>
+  <!-- slice cuts -->
+  <g stroke="#E8A94C" stroke-width="5" opacity="0.7">
+    <line x1="600" y1="400" x2="600" y2="185"/>
+    <line x1="600" y1="400" x2="786" y2="507"/>
+    <line x1="600" y1="400" x2="414" y2="507"/>
+  </g>
+  <!-- pulled slice top right -->
+  <g transform="translate(88 -58) rotate(12 700 300)">
+    <path d="M700 215 L838 330 Q700 372 700 330 Z" fill="#FFC93C"/>
+    <path d="M700 215 L838 330 Q700 372 700 330" fill="none" stroke="#E8A94C" stroke-width="5"/>
+    <path d="M700 215 Q769 268 838 330 Q769 300 700 330 Z" fill="#E8A94C"/>
+    <circle cx="760" cy="290" r="20" fill="#D94F3D"/>
+    <ellipse cx="730" cy="300" rx="16" ry="8" fill="#2E9E5B" transform="rotate(-25 730 300)"/>
+  </g>
+  <!-- floating tomato and basil -->
+  <circle cx="180" cy="250" r="34" fill="#D94F3D"/>
+  <path d="M180 218 q4 -14 18 -14 q-2 12 -18 14" fill="#2E9E5B"/>
+  <ellipse cx="1010" cy="270" rx="34" ry="16" fill="#2E9E5B" transform="rotate(-30 1010 270)"/>
+  <circle cx="210" cy="520" r="12" fill="#D94F3D"/>
+  <circle cx="990" cy="520" r="12" fill="#FFC93C"/>
+</svg>

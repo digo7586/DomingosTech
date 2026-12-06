@@ -1,32 +1,25 @@
-
-
 section {
     padding: 10rem 15% 7.5rem;
-   
-}
-
-#img {
-  position: fixed;
-  right: 0;
-  bottom: 0;
-  min-width: 100%;
-  min-height: 100%;
-  z-index: -1;
 }
 
 .home {
-position: relative;
-height: 100vh;
-width: 100%;
-background-image: url(../img/tec.png);
-background-size: cover;
-background-position: center;
-display: flex;
-align-items: center;
-justify-content: center;
-Background-attachment: fixed;
+    position: relative;
+    height: 100vh;
+    min-height: 640px;
+    width: 100%;
+    background-image:
+        radial-gradient(ellipse at 72% 18%, rgba(14, 163, 113, .14), transparent 55%),
+        linear-gradient(180deg, #ffffff 0%, #e7f5ee 100%);
+    background-size: cover;
     background-position: center;
-    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-text {
+    max-width: 720px;
+    text-align: center;
 }
 
 .home-text h1 {
@@ -35,31 +28,40 @@ Background-attachment: fixed;
     line-height: 1.1;
     margin: 0 0 8px;
     text-transform: uppercase;
+    color: var(--ink);
 }
 
 .home-text h3 {
-    margin: 0 0 2.18rem;
+    margin: 0 0 1.4rem;
     font-size: 3.4rem;
     font-weight: 300;
     line-height: 1.1;
+    color: var(--ink);
 }
 
-.home-text p {
-    font-size: 15px;
-    line-height: 1.8;
+.home-text h3 .destaque {
+    font-weight: 500;
+}
+
+.home-lead {
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: var(--muted);
+    margin-bottom: 2.2rem;
+}
+
+.home-cta {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
     margin-bottom: 2.5rem;
 }
 
-
-
-
-
 .redes-sociais {
-    position: absolute;
-    
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     gap: 1.2rem;
 }
@@ -67,18 +69,19 @@ Background-attachment: fixed;
 .redes-sociais a {
     transition: all 0.2s ease-in;
     font-size: 1.5rem;
-    color: var(--gray);
+    color: var(--muted);
     transform: translateY(0);
 }
 
 .redes-sociais a:hover {
     transform: translateY(-5px);
+    color: var(--green);
 }
 
 .redes-sociais a:hover .fa-github {
-    color: #454545;
+    color: var(--ink);
 }
 
 .redes-sociais a:hover .fa-linkedin {
     color: #0e76a8;
-} 
+}

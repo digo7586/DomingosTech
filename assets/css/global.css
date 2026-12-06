@@ -1,5 +1,3 @@
-
-
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
 
 * {
@@ -8,23 +6,32 @@
     box-sizing: border-box;
 }
 
- ::-webkit-scrollbar {
-    width: 3px;
-    color: var(--gold);
-    transition: all .4s ease;
+:root {
+    --green: #0ea371;
+    --green-dark: #052e21;
+    --green-soft: #e7f5ee;
+    --bg: #f4f7f4;
+    --surface: #ffffff;
+    --ink: #101828;
+    --muted: #475467;
+    --line: #e4e7e4;
+    --gradient: linear-gradient(135deg, #0ea371, #0b7a57);
+    --fonte: 'Poppins';
+    /* aliases kept so older rules still render in-theme */
+    --gold: var(--green);
+    --black: var(--ink);
+    --white: #ffffff;
+    --gray: var(--muted);
+}
+
+::-webkit-scrollbar {
+    width: .3rem;
+    background-color: var(--line);
 }
 
 ::-webkit-scrollbar-thumb {
-    background: var(--gold);
-    border-radius: 4px;
-    width: 3px;
-    transition: all .4s ease;
-}
-
-::-webkit-scrollbar-track {
-    background: var(--black);
-    border-radius: 4px;
-    width: 3px;
+    background: var(--gradient);
+    border-radius: 1rem;
 }
 
 input::-webkit-outer-spin-button,
@@ -33,54 +40,64 @@ input::-webkit-inner-spin-button {
     margin: 0;
 }
 
-:root {
-    --gold: #FFBE00;
-    --black: #050505;
-    --white: #fafafa;
-    --gray: #c9c9c9;
-    --gradient: linear-gradient(45deg, #FFBE00, #d68f0a);
-    --fonte: 'Poppins';
-   
-}
-
 body {
     overflow-x: hidden;
-    width: 100%; 
+    width: 100%;
     font-family: var(--fonte), sans-serif;
-    background-color: #0A090E;
-    color: var(--white);
+    background-color: var(--bg);
+    color: var(--ink);
 }
 
-
-
+/* Se a biblioteca de animação não carregar, o conteúdo aparece mesmo assim. */
+.no-aos [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+}
 
 .container, .navlist, .about, .services-content, section {
     max-width: 100%;
 }
 
-li,a {
+li, a {
     text-decoration: none;
     list-style: none;
-    color: var(--white);
+    color: var(--ink);
 }
 
-
 .btn {
-    padding: 0.7rem 1.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    padding: 0.85rem 1.6rem;
     cursor: pointer;
     border: none;
     outline: none;
-    border-radius: 10px;
-    background-color: var(--gold);
-    color: var(--white);
-    font-size: 1.2rem;
-    transition: all 0.4s ease;
+    border-radius: 999px;
+    background-color: var(--green);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: var(--fonte), sans-serif;
+    transition: all 0.3s ease;
 }
 
 .btn:hover {
-    background-color: #7a7979;
-    color: var(--gold);
-    
+    background-color: #0b7a57;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-ghost {
+    background-color: var(--surface);
+    color: var(--green);
+    border: 2px solid var(--green);
+}
+
+.btn-ghost:hover {
+    background-color: var(--green-soft);
+    color: #0b7a57;
+    transform: translateY(-2px);
 }
 
 header {
@@ -107,23 +124,20 @@ header.hidden {
     font-size: 1.6rem;
     font-weight: 700;
     letter-spacing: 1px;
+    color: var(--ink);
+    white-space: nowrap;
 }
-
-/* text changing */
 
 .destaque {
-    color: var(--gold);
+    color: var(--green);
 }
 
-/* menu of navigation */
-
 .navlist {
-   display: flex;
-   
+    display: flex;
 }
 
 .navlist a {
-    color: #d3d3d3;
+    color: var(--muted);
     font-size: 1rem;
     font-weight: 500;
     margin: 0 1.5rem;
@@ -131,103 +145,56 @@ header.hidden {
 }
 
 .navlist a:hover {
-    color: var(--gold); 
-   
+    color: var(--green);
 }
 
 .navlist a.active {
-    color: var(--gold); 
+    color: var(--green);
 }
 
-/*  icon hamburger */
-
 .menu-icon {
-    
     display: none;
-
     font-size: 1.8rem;
     cursor: pointer;
     z-index: 1000;
+    color: var(--ink);
 }
 
 header.sticky {
-    background: #0E0D12;
-    border-bottom: 1px solid #ffffff1a;
+    background: rgba(255, 255, 255, .92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 4px 24px rgba(16, 24, 40, .06);
     padding: 12px 15%;
 }
 
-  /*====  scrollbar ============================ */
-  ::-webkit-scrollbar {
-    width: .3rem;
-    background-color: #0f0f0f;
-  }
-  
-  ::-webkit-scrollbar-thumb {
-    width: .3rem;
-    background: var(--gradient);
-    border-radius: 1rem;
-  }
-  
-    /* buttonWhatsapp =================== */
-  #buttonWhatsapp {
-      position: fixed;
-      bottom: 1rem;
-      right: 1rem;
-      z-index: 100;
-    
-      opacity: 0;
-      visibility: hidden;
-    
-      transform: translateY(100%);
-      transition: all 300ms ease-in-out;
-    }
-    
-    #buttonWhatsapp.show {
-      opacity: 1;
-      visibility: visible;
-    
-      transform: translateY(0);
-    }
-    
-    #buttonWhatsapp img {
-      width: 6rem;
-      transition: all 300ms ease-in-out;
-    }
-    
-    #buttonWhatsapp svg:hover {
-      transform: scale(1.1);
-    }
-
 .footer {
     width: 100%;
-    padding: 1rem;
+    padding: 1.5rem 1rem;
     display: flex;
-    justify-content: space-evenly; 
+    justify-content: space-evenly;
     align-items: center;
-    color: #777777;
+    color: #667085;
     font-size: 1rem;
     text-align: center;
     flex-wrap: wrap;
+    background: var(--surface);
+    border-top: 1px solid var(--line);
 }
 
 .footer p {
     margin: 0;
 }
 
-
 @media (max-width: 768px) {
     .footer {
         flex-direction: column;
     }
-    
+
     .footer p {
         margin-bottom: 0.5rem;
-        width: 100%; 
+        width: 100%;
         text-align: center;
     }
 }
-
-
-
-
-

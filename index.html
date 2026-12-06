@@ -4,22 +4,23 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0ea371" />
 
      <!-- SEO Meta Tags -->
     <meta name="description"
         content="Diego Domingos - Desenvolvedor Freelancer especializado em criação de sites, landing pages, rebranding e suporte técnico contínuo. Transforme sua presença digital com soluções personalizadas." />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="Diego Domingos">
-    
+
     <!-- Keywords -->
     <meta name="keywords"
         content="desenvolvedor web, freelancer, criação de sites, landing pages, rebranding, suporte técnico, otimização de SEO, sites personalizados, Domingos Tech&Code, soluções digitais, desenvolvimento web, presença digital" />
-    
+
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Diego Domingos │ Desenvolvedor Freelancer" />
     <meta property="og:description" content="Transforme sua presença digital com Diego Domingos. Criação de sites, landing pages e muito mais!" />
-    <meta property="og:image" content="assets/image/logoPNG.ico" />
-    <meta property="og:url" content="https://seusite.com" />
+    <meta property="og:image" content="assets/image/logoPNG.png" />
+    <meta property="og:url" content="https://digo7586.github.io/DomingosTech/" />
     <meta property="og:type" content="website" />
 
     <!-- FAVICON -->
@@ -29,12 +30,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
-    <!--Carousel css  -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
-
-    <!--EmailJS-->
-    <script type="text/javascript" src="https://cdn.emailjs.com/sdk/2.3.2/email.min.js"></script>
 
     <!--AOS CSS-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
@@ -74,6 +69,16 @@
                     <span>Desenvolvedor </span><span class="destaque texto-animado"></span>
                 </h3>
 
+                <p class="home-lead" data-aos="fade-up" data-aos-duration="2000">
+                    Crio sites e landing pages modernas, rápidas e responsivas para levar
+                    o seu negócio a um novo nível online.
+                </p>
+
+                <div class="home-cta" data-aos="fade-up" data-aos-duration="2200">
+                    <a href="#projects" class="btn">Ver meus projetos <i class="fa-solid fa-arrow-down"></i></a>
+                    <a href="https://wa.me/5511962795416" target="_blank" class="btn btn-ghost"><i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp</a>
+                </div>
+
                 <div class="redes-sociais" data-aos="fade-down">
                     <a href="https://github.com/digo7586" target="_blank"><i class="fab fa-github"></i></a>
                     <a href="https://www.linkedin.com/in/diego-domingos-159186233/" target="_blank"><i
@@ -87,10 +92,10 @@
 
         <!--Start Section About-->
         <section class="about" id="about">
-           <!-- <div class="about-img" data-aos="fade-up">
-                <img src="./assets/image/digo2.png" alt="" />
+            <div class="about-img" data-aos="fade-up">
+                <img src="./assets/image/dd.png" alt="Foto de Diego Domingos" />
             </div>
--->
+
             <div class="about-text" data-aos="fade-up" data-aos-duration="2000">
 
 
@@ -105,13 +110,24 @@
                     Estou à disposição para fazer isso acontecer.<br />
                     Entre em contato!
                 </p>
+
+                <h3 class="tech-title">Tecnologias que uso</h3>
+                <div class="stacks" data-aos="fade-up" data-aos-duration="2000">
+                    <div class="card-tech"><img src="./assets/image/skills-img/html5.png" alt="HTML5"><span>HTML5</span></div>
+                    <div class="card-tech"><img src="./assets/image/skills-img/css3.png" alt="CSS3"><span>CSS3</span></div>
+                    <div class="card-tech"><img src="./assets/image/skills-img/javascript.png" alt="JavaScript"><span>JavaScript</span></div>
+                    <div class="card-tech"><img src="./assets/image/skills-img/bootstrap.png" alt="Bootstrap"><span>Bootstrap</span></div>
+                    <div class="card-tech"><img src="./assets/image/skills-img/figma.png" alt="Figma"><span>Figma</span></div>
+                    <div class="card-tech"><img src="./assets/image/skills-img/php.png" alt="PHP"><span>PHP</span></div>
+                    <div class="card-tech"><img src="./assets/image/skills-img/wordpress.png" alt="WordPress"><span>WordPress</span></div>
+                </div>
             </div>
 
         </section>
         <!--end Section About-->
 
-        <!-- start servic -->
-         <section id="servic">
+        <!-- start service -->
+         <section id="services">
 
         <div class="wrapper">
             <div class="content">
@@ -119,9 +135,9 @@
                     <h2>Serviços <span>oferecidos</span></h2>
                 </div>
                <div class="cards">
-                   
+
                     <div class="card-container">
-                        <img class="icone um" src="./assets/image/web.png" alt="">
+                        <span class="service-icon"><i class="fa-solid fa-globe"></i></span>
                         <div class="card">
                             <h3><span>Sites</span> para seu negócio</h3>
                             <p>Desenvolvo <span>sites personalizados</span> e estratégicos que se alinham às suas metas, garantindo presença digital forte e resultados eficazes.</p>
@@ -129,7 +145,7 @@
                     </div>
 
                      <div class="card-container">
-                        <img class="icone dois" src="./assets/image/rocket.png" alt="">
+                        <span class="service-icon"><i class="fa-solid fa-rocket"></i></span>
                         <div class="card">
                             <h3><span>Landing</span> Pages</h3>
                             <p>Crio <span>Landing Pages</span> focadas em conversão, otimizadas para captar leads e <span>maximizar suas vendas</span> de forma eficaz.</p>
@@ -137,7 +153,7 @@
                     </div>
 
                     <div class="card-container">
-                        <img class="icone tres" src="./assets/image/rebranding.png" alt="">
+                        <span class="service-icon"><i class="fa-solid fa-pen-nib"></i></span>
                         <div class="card">
                             <h3><span>Rebranding</span> e atualizações</h3>
                             <p>Transformo sua marca com <span>rebranding estratégico</span>, renovando seu site para refletir sua essência e conquistar novos mercados.</p>
@@ -145,56 +161,21 @@
                     </div>
 
                     <div class="card-container">
-                        <img class="icone quatro" src="./assets/image/suport.png" alt="">
+                        <span class="service-icon"><i class="fa-solid fa-headset"></i></span>
                         <div class="card">
                             <h3><span>Suporte</span> eficiente</h3>
                             <p>Ofereço suporte técnico contínuo para garantir que seu site esteja sempre <span>funcionando perfeitamente</span> e otimizado para resultados.</p>
                         </div>
-                    </div>   
+                    </div>
                 </div>
             </div>
-        </div>  
+        </div>
 
         <div class="blush"></div>
     </section>
-        
-        
-         <!-- end service -->
-       
+        <!-- end service -->
 
-       
-                  
-
-      <!--   <section id="clientes">
-            <div class="wrapper">
-                <div class="content">
-                    <header>
-                        <span>CLIENTES</span>
-                        <h2>Nossos queridinhos</h2>
-                    </header>
-    
-                    <div class="slide um">
-                        <div class="slide-text">
-                          <img src="./assets/image/skills-img/bootstrap.png" alt="">
-                          <img src="./assets/image/skills-img/css3.png" alt="">
-                          <img src="./assets/image/skills-img/figma.png" alt="">
-                          <img src="./assets/image/skills-img/html5.png" alt="">
-                          <img src="./assets/image/skills-img/javascript.png" alt="">
-                          <img src="./assets/image/skills-img/php.png" alt="">
-                          <img src="./assets/image/skills-img/wordpress.png" alt="">
-                         
-                          
-                         
-                        </div>
-                      
-                    </div>
-                   
-                </div>
-            </div>
-        </section> -->
-        <!-- end slide -->
-
-        <!-- start portfolio -->
+      <!-- start portfolio -->
         <section id="projects">
             <div class="wrapper">
                 <div class="main-text" data-aos="fade-up" data-aos-duration="2500">
@@ -202,86 +183,82 @@
                     </div>
 
                 <div class="cards">
-                    <div  class="card left" data-aos="fade-left" data-aos-duration="2500">
+                    <div class="card left" data-aos="fade-left" data-aos-duration="2500">
                         <div class="image">
                             <a target="_blank" href="https://deliciasdoce.vercel.app/">
-                                <img src="./assets/img/mkp1.webp" alt="mockup site Doce$sabor - Confeitaria">
+                                <img src="./assets/img/capa-doce.svg" alt="Capa do site Doce &amp; Sabor - Confeitaria">
                             </a>
                         </div>
 
                         <div class="text">
-                            <p><span style="color: #ff5fc7;">Doce <span/><span style="color: #5CE1E6;">&</span> <span style="color: #cb6ce6;">Sabor</span></p>
+                            <h3><span style="color: #ff5fc7;">Doce</span> <span style="color: #0ea371;">&amp;</span> <span style="color: #cb6ce6;">Sabor</span></h3>
                             <h4>Site para confeitaria.</h4>
+                            <div class="tech-tags">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                            </div>
+                            <div class="project-actions">
+                                <a class="btn" target="_blank" href="https://deliciasdoce.vercel.app/">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
                         </div>
-<!--
-                        <div class="technologies">
-                            <ion-icon name="logo-javascript"></ion-icon>
-                            <ion-icon name="logo-html5"></ion-icon>
-                            <ion-icon name="logo-css3"></ion-icon>
-                        </div>
-                                -->
                     </div>
-                                        <!--  -->
+
                      <div class="card left" data-aos="fade-left" data-aos-duration="2500">
                         <div class="image">
                             <a target="_blank" href="https://cardapio-pizza.vercel.app/">
-                                <img src="./assets/image/pizza001.png" alt="mockup site Pizzaria">
+                                <img src="./assets/img/capa-pizza.svg" alt="Capa do site Konoha Pizzaria - Cardápio online">
                             </a>
                         </div>
 
                         <div class="text">
-                            <p><span style="color: #F59E0C;">Konoha <span/><span style="color: #FFF;">Pizzaria</span></p>
-                            <h4>Cardapio online.</h4>
+                            <h3><span style="color: #F59E0C;">Konoha</span> Pizzaria</h3>
+                            <h4>Cardápio online.</h4>
+                            <div class="tech-tags">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                            </div>
+                            <div class="project-actions">
+                                <a class="btn" target="_blank" href="https://cardapio-pizza.vercel.app/">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
                         </div>
-<!--
-                        <div class="technologies">
-                            <ion-icon name="logo-javascript"></ion-icon>
-                            <ion-icon name="logo-html5"></ion-icon>
-                            <ion-icon name="logo-css3"></ion-icon>
-                        </div>
-                                -->
                     </div>
-                                    <!--  -->
+
                     <div class="card left" data-aos="fade-right" data-aos-duration="2500">
                         <div class="image">
-                            <a target="_blank" href="#">
-                                <img src="./assets/img/bronzeCapa.png"
-                                    alt="Landing Page">
-                            </a>
+                            <img src="./assets/img/bronzeCapa.png"
+                                alt="Landing Page - Clínica de bronzeamento">
                         </div>
 
                         <div class="text">
-                            <p><span style="color: #1f7bf1;">Clínica <span/><span style="color: #FFF;">de bronzeamento <span/></p>
+                            <h3><span style="color: #1f7bf1;">Clínica</span> de bronzeamento</h3>
                             <h4>Landing Page</h4>
+                            <div class="project-actions">
+                                <span class="badge-soon">Em breve</span>
+                            </div>
                         </div>
-<!--
-                        <div class="technologies">
-                            <ion-icon name="logo-javascript"></ion-icon>
-                            <ion-icon name="logo-html5"></ion-icon>
-                            <ion-icon name="logo-css3"></ion-icon>
-                        </div>
-                        -->
                     </div>
 
-                                <div class="card left" data-aos="fade-right" data-aos-duration="2500">
+                    <div class="card left" data-aos="fade-right" data-aos-duration="2500">
                         <div class="image">
                             <a target="_blank" href="https://ingrid-mello.vercel.app/">
-                                <img src="./assets/img/showCapa.png"
-                                    alt="Landing Page">
+                                <img src="./assets/img/capa-shows.svg"
+                                    alt="Capa do site Shows e eventos - Ingrid Mello">
                             </a>
                         </div>
 
                         <div class="text">
-                            <p><span style="color: #11f1aa;">Shows  </span><span style="color: #FFF;">e eventos</span></p>
+                            <h3><span style="color: #0ea371;">Shows</span> e eventos</h3>
                             <h4>Site responsivo</h4>
+                            <div class="tech-tags">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a class="btn" target="_blank" href="https://ingrid-mello.vercel.app/">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
                         </div>
-<!--
-                        <div class="technologies">
-                            <ion-icon name="logo-javascript"></ion-icon>
-                            <ion-icon name="logo-html5"></ion-icon>
-                            <ion-icon name="logo-css3"></ion-icon>
-                        </div>
-                        -->
                     </div>
 
 
@@ -289,7 +266,7 @@
             </div>
 
         </section>
-        <!-- end portifolio -->
+        <!-- end portfolio -->
 
         <!-- start contact -->
         <section id="contact" class="contact">
@@ -299,9 +276,13 @@
                     <h1>Entre em Contato</h1>
                 </div>
                 <div class="content-contact">
-                    <div class="center-contact" data-aos="fade-right" data-aos-duration="2500">     
+                    <div class="center-contact" data-aos="fade-right" data-aos-duration="2500">
+                        <div class="contact-actions">
+                            <a href="https://wa.me/5511962795416" target="_blank" class="btn"><i class="fa-brands fa-whatsapp"></i> (11) 96279-5416</a>
+                            <a href="mailto:dmgcode95@gmail.com" class="btn btn-ghost"><i class="fa-solid fa-envelope"></i> dmgcode95@gmail.com</a>
+                        </div>
                         <div class="list-contact">
-                        
+
                             <div class="container-list">
                                 <ul>
                                     <li><i class="fa-solid fa-envelope"></i> Email: dmgcode95@gmail.com</li>
@@ -316,7 +297,7 @@
                             <a href="https://www.linkedin.com/in/diego-domingos-159186233/" target="_blank"><i
                                     class="fab fa-linkedin"></i></a>
                             <a href="https://wa.me/5511962795416" target="_blank"><i
-                                    class="fab fa-whatsapp"></i></a>
+                                    class="fa-brands fa-whatsapp"></i></a>
 
                         </div>
                     </div>
@@ -331,57 +312,23 @@
 
     <!--Footer-->
     <footer class="footer">
-        <p> © 2025 Domingos Tech Todos os direitos reservados </p>
+        <p> © 2026 Domingos Tech Todos os direitos reservados </p>
         <p>Desenvolvido <span class="destaque">Diego Domingos</span></p>
     </footer>
     <!--End Footer-->
 
-    <!--OwlCarousel-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
-
-    <script>
-        $(document).ready(function () {
-            $('.owl-carousel').owlCarousel({
-                loop: true,
-                margin: 32,
-                nav: false,
-                dots: true,
-                autoplay: true,
-                autoplayTimeout: 3000,
-                autoplayHoverPause: true,
-                responsive: {
-                    0: { items: 1 },
-                    768: { items: 2 },
-                    1025: { items: 2 },
-                    1500: { items: 3 }
-                }
-            });
-        });
-    </script>
-
-    <script>
-        AOS.init();
-
-        // Máscara para o campo WhatsApp
-        document.getElementById('whatsapp').addEventListener('input', function (e) {
-            let value = e.target.value.replace(/\D/g, '');
-            value = value.replace(/^(\d{2})(\d{5})(\d{4}).*/, '($1) $2-$3');
-            e.target.value = value;
-        });
-    </script>
-
-
-
     <!--Scripts-->
-
-
-    <script src="assets/js/headerAnimation.js"></script>
-    <script src="assets/js/textAnimation.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
     <script>
-        AOS.init();
+        if (window.AOS) {
+            AOS.init();
+        } else {
+            // Se a animação não carregar, mostra o conteúdo mesmo assim.
+            document.documentElement.classList.add('no-aos');
+        }
     </script>
+    <script src="assets/js/headerAnimation.js"></script>
+    <script src="assets/js/textAnimation.js"></script>
 </body>
 
 </html>

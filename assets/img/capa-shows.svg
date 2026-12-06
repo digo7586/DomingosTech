@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Palco de show com microfone e luzes verdes">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#052E21"/>
+      <stop offset="1" stop-color="#0B6B4A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#0EA371" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#0EA371" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <!-- light beams -->
+  <polygon points="180,0 330,0 620,560 430,560" fill="url(#beam)"/>
+  <polygon points="870,0 1020,0 770,560 580,560" fill="url(#beam)"/>
+  <!-- stage lights -->
+  <g fill="#FFD166">
+    <circle cx="255" cy="26" r="16"/>
+    <circle cx="945" cy="26" r="16"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.9">
+    <circle cx="255" cy="26" r="7"/>
+    <circle cx="945" cy="26" r="7"/>
+  </g>
+  <!-- confetti dots -->
+  <g>
+    <circle cx="150" cy="180" r="7" fill="#FFD166"/>
+    <circle cx="240" cy="300" r="6" fill="#5CE1E6"/>
+    <circle cx="1050" cy="180" r="7" fill="#FF8FA3"/>
+    <circle cx="960" cy="300" r="6" fill="#FFD166"/>
+    <circle cx="90" cy="430" r="6" fill="#5CE1E6"/>
+    <circle cx="1110" cy="430" r="6" fill="#FFD166"/>
+    <circle cx="330" cy="120" r="5" fill="#FF8FA3"/>
+    <circle cx="870" cy="120" r="5" fill="#5CE1E6"/>
+  </g>
+  <!-- music notes -->
+  <g fill="#FFD166">
+    <ellipse cx="300" cy="470" rx="22" ry="16" transform="rotate(-15 300 470)"/>
+    <rect x="318" y="360" width="7" height="112" rx="3"/>
+    <path d="M325 360 q44 8 40 52 q-2 -34 -40 -38 Z"/>
+    <ellipse cx="900" cy="470" rx="22" ry="16" transform="rotate(-15 900 470)"/>
+    <rect x="918" y="360" width="7" height="112" rx="3"/>
+    <path d="M925 360 q44 8 40 52 q-2 -34 -40 -38 Z"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.9">
+    <ellipse cx="180" cy="540" rx="16" ry="12" transform="rotate(-15 180 540)"/>
+    <rect x="194" y="452" width="6" height="90" rx="3"/>
+    <ellipse cx="1020" cy="540" rx="16" ry="12" transform="rotate(-15 1020 540)"/>
+    <rect x="1034" y="452" width="6" height="90" rx="3"/>
+  </g>
+  <!-- stage floor -->
+  <ellipse cx="600" cy="640" rx="430" ry="42" fill="#032117"/>
+  <ellipse cx="600" cy="632" rx="360" ry="30" fill="#0EA371" opacity="0.35"/>
+  <!-- microphone -->
+  <g>
+    <rect x="594" y="330" width="12" height="240" rx="6" fill="#1B1B1B"/>
+    <line x1="600" y1="570" x2="520" y2="640" stroke="#1B1B1B" stroke-width="10" stroke-linecap="round"/>
+    <line x1="600" y1="570" x2="680" y2="640" stroke="#1B1B1B" stroke-width="10" stroke-linecap="round"/>
+    <line x1="600" y1="570" x2="600" y2="645" stroke="#1B1B1B" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="600" cy="290" r="52" fill="#E8E8E8"/>
+    <circle cx="600" cy="290" r="52" fill="none" stroke="#B9B9B9" stroke-width="3"/>
+    <path d="M556 268 h88 M552 290 h96 M556 312 h88" stroke="#B9B9B9" stroke-width="4" stroke-linecap="round"/>
+    <path d="M572 332 q28 26 56 0 l-6 26 h-44 Z" fill="#1B1B1B"/>
+  </g>
+  <!-- crowd -->
+  <g fill="#032117">
+    <circle cx="120" cy="690" r="26"/>
+    <path d="M80 750 v-28 a40 40 0 0 1 80 0 v28 Z"/>
+    <circle cx="260" cy="700" r="24"/>
+    <path d="M224 750 v-26 a36 36 0 0 1 72 0 v26 Z"/>
+    <circle cx="940" cy="700" r="24"/>
+    <path d="M904 750 v-26 a36 36 0 0 1 72 0 v26 Z"/>
+    <circle cx="1080" cy="690" r="26"/>
+    <path d="M1040 750 v-28 a40 40 0 0 1 80 0 v28 Z"/>
+    <rect x="150" y="600" width="14" height="90" rx="7" transform="rotate(18 157 645)"/>
+    <rect x="1030" y="600" width="14" height="90" rx="7" transform="rotate(-18 1037 645)"/>
+  </g>
+</svg>

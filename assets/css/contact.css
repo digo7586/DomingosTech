@@ -3,12 +3,9 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url(../img/tec6.png);
-    
 }
 
 .container-contact {
-    
     width: 100%;
     padding: 2rem 0;
     display: flex;
@@ -25,11 +22,11 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-   
 }
 
 .headline h1 {
     font-size: 2.5rem;
+    color: var(--ink);
 }
 
 .headline span {
@@ -46,6 +43,13 @@
     flex-grow: 1;
 }
 
+.contact-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
 .left-contact,
 .right-contact {
     width: 100%;
@@ -55,14 +59,14 @@
     width: 100%;
     font-size: 1.2rem;
     font-weight: 600;
-    color: var(--white);
+    color: var(--ink);
 }
 
 .text-contact p {
     width: 100%;
     font-size: 1rem;
     font-weight: 300;
-    color: var(--gray);
+    color: var(--muted);
 }
 
 .list-contact {
@@ -85,7 +89,7 @@
 
 .container-list li {
     font-size: 1.2rem;
-    color: var(--gray);
+    color: var(--muted);
     margin-bottom: 0.5rem;
     display: flex;
     align-items: center;
@@ -93,15 +97,16 @@
 }
 
 .container-list i {
-    color: var(--gold);
+    color: var(--green);
     font-size: 1.4rem;
 }
 
 .redes-sociais-contato {
     display: flex;
     align-items: center;
-    justify-content: left;
+    justify-content: center;
     gap: 1rem;
+    flex-wrap: wrap;
 }
 
 .redes-sociais-contato span {
@@ -111,16 +116,17 @@
 .redes-sociais-contato a {
     transition: all 0.3s ease;
     font-size: 1.5rem;
-    color: var(--gray);
+    color: var(--muted);
     transform: translateY(0);
 }
 
 .redes-sociais-contato a:hover {
     transform: translateY(-5px);
+    color: var(--green);
 }
 
 .redes-sociais-contato a:hover .fa-github {
-    color: #454545;
+    color: var(--ink);
 }
 
 .redes-sociais-contato a:hover .fa-linkedin {
@@ -128,7 +134,5 @@
 }
 
 .redes-sociais-contato a:hover .fa-whatsapp {
-    color: #30D56E;
+    color: #25d366;
 }
-
-
