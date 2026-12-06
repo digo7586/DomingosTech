@@ -2,41 +2,47 @@
     section {
         padding: 6.8rem 3% 3.7rem;
     }
+    header,
+    header.sticky {
+        padding-left: 3%;
+        padding-right: 3%;
+    }
+    .footer {
+        padding-left: 3%;
+        padding-right: 3%;
+    }
 }
 
 @media (max-width: 1100px) {
-    .home-text h3 {
-        font-size: 2.5rem;
+    .home-inner {
+        grid-template-columns: 1fr;
+        gap: 3.5rem;
+    }
+    .home-text {
+        text-align: center;
     }
     .home-text h1 {
-        font-size: 4rem;
+        font-size: 3.2rem;
+    }
+    .home-text h3 {
+        font-size: 2rem;
+    }
+    .home-lead {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .home-cta,
+    .redes-sociais {
+        justify-content: center;
+    }
+    .home-stats {
+        justify-content: center;
+    }
+    .home-photo-frame {
+        max-width: 320px;
     }
     .home {
-        height: 87vh;
-    }
-}
-
-@media (max-width: 1072px) {
-    .services-content {
-        grid-template-columns: repeat(auto-fit, minmax(300px, auto));
-    }
-}
-
-@media (max-width: 1008px) {
-    .services-content {
-        grid-template-columns: repeat(auto-fit, minmax(280px, auto));
-    }
-}
-
-@media (max-width: 944px) {
-    .services-content {
-        grid-template-columns: repeat(auto-fit, minmax(270px, auto));
-    }
-}
-
-@media (max-width: 912px) {
-    section.services {
-        padding: 2rem;
+        padding-top: 9rem;
     }
 }
 
@@ -54,7 +60,41 @@
         height: auto;
         max-width: 18rem;
     }
+    .about-text .eyebrow,
+    .about-text h2,
+    .about-text h4 {
+        text-align: center;
+    }
     .contact {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .logo {
+        font-size: 1.4rem;
+    }
+    .home-text h1 {
+        font-size: 2.5rem;
+    }
+    .home-text h3 {
+        font-size: 1.8rem;
+    }
+    .home {
+        min-height: 100vh;
+    }
+    .section-head h2,
+    .section-head h3 {
+        font-size: 2rem;
+    }
+    .headline h2 {
+        font-size: 2rem;
+    }
+    #projects .image img {
+        width: 100%;
+        margin-top: 0;
+    }
+    .about-info {
         grid-template-columns: 1fr;
     }
 }
@@ -72,7 +112,7 @@
         display: flex;
         flex-direction: column;
         background: #ffffff;
-        box-shadow: 0 12px 30px rgba(16, 24, 40, .12);
+        box-shadow: 0 12px 30px rgba(15, 23, 42, .18);
         text-align: left;
         transition: all .45s ease;
     }
@@ -84,10 +124,10 @@
         color: var(--muted);
     }
     .navlist a:hover {
-        color: var(--green);
+        color: var(--blue);
     }
     .navlist a.active {
-        color: var(--green);
+        color: var(--blue);
     }
 
     .navlist.open {
@@ -113,7 +153,7 @@
         font-size: 1rem;
     }
     .home {
-        height: 100vh;
+        min-height: 100vh;
     }
 
     #projects .image img {
@@ -121,27 +161,21 @@
         margin-top: 0;
     }
 
-    #servic .content {
+    #services .content {
         padding-block: 4rem;
     }
-}
 
-@media (max-width: 768px) {
-    .logo {
-        font-size: 1.4rem;
+    .home-stats {
+        gap: 1.5rem;
     }
-    .home-text h1 {
-        font-size: 2.5rem;
+    .home-stat strong {
+        font-size: 1.5rem;
     }
-    .home-text h3 {
-        font-size: 1.8rem;
+    .home-availability {
+        font-size: .8rem;
+        padding: .6rem 1rem;
     }
-    .home {
-        height: 100vh;
-    }
-
-    #projects .image img {
+    .contact-actions .btn {
         width: 100%;
-        margin-top: 0;
     }
 }

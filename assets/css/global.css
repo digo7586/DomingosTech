@@ -7,25 +7,30 @@
 }
 
 :root {
-    /* Paleta 2026 — claro editorial: Cloud Dancer + teal + laranja */
-    --teal: #0F5C63;
-    --teal-dark: #0A454B;
-    --teal-soft: #E3EDEF;
-    --forest: #123524;
-    --accent: #E65C00;
-    --accent-dark: #C24E00;
-    --bg: #F0EEE9;
+    /* Paleta 2026 — herói escuro + claro editorial + gradiente azul → violeta */
+    --navy: #0A0F1E;
+    --navy-soft: #111832;
+    --blue: #2563EB;
+    --violet: #7C3AED;
+    --gradient: linear-gradient(135deg, #2563EB, #7C3AED);
+    --gradient-soft: #EEF2FF;
+    --bg: #F8FAFC;
     --surface: #ffffff;
-    --ink: #111827;
-    --muted: #475467;
-    --line: #E0DCD2;
-    --gradient: linear-gradient(135deg, #0F5C63, #0A454B);
+    --ink: #0F172A;
+    --muted: #64748B;
+    --line: #E2E8F0;
     --fonte: 'Poppins';
     /* aliases kept so older rules still render in-theme */
-    --green: var(--teal);
-    --green-dark: var(--forest);
-    --green-soft: var(--teal-soft);
-    --gold: var(--teal);
+    --teal: var(--blue);
+    --teal-dark: var(--navy);
+    --teal-soft: var(--gradient-soft);
+    --forest: var(--navy);
+    --accent: var(--violet);
+    --accent-dark: var(--violet);
+    --green: var(--blue);
+    --green-dark: var(--navy);
+    --green-soft: var(--gradient-soft);
+    --gold: var(--violet);
     --black: var(--ink);
     --white: #ffffff;
     --gray: var(--muted);
@@ -71,6 +76,41 @@ li, a {
     color: var(--ink);
 }
 
+/* Cabeçalho de seção reutilizável (modelos 1, 2 e 4) */
+.eyebrow {
+    font-size: .85rem;
+    font-weight: 700;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    margin-bottom: .6rem;
+}
+
+.section-head {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-head h2,
+.section-head h3 {
+    font-size: 2.4rem;
+    line-height: 1.15;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.section-head .destaque {
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
 .btn {
     display: inline-flex;
     align-items: center;
@@ -81,7 +121,7 @@ li, a {
     border: none;
     outline: none;
     border-radius: 999px;
-    background-color: var(--green);
+    background: var(--gradient);
     color: #fff;
     font-size: 1rem;
     font-weight: 600;
@@ -90,21 +130,45 @@ li, a {
 }
 
 .btn:hover {
-    background-color: #0A454B;
+    filter: brightness(1.08);
     color: #fff;
     transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(37, 99, 235, .35);
+}
+
+/* Botão principal com gradiente (usado no herói e no CTA final) */
+.btn-primary {
+    background: var(--gradient);
+    color: #fff;
+    box-shadow: 0 10px 24px rgba(124, 58, 237, .35);
 }
 
 .btn-ghost {
     background-color: var(--surface);
-    color: var(--green);
-    border: 2px solid var(--green);
+    color: var(--blue);
+    border: 2px solid var(--blue);
 }
 
 .btn-ghost:hover {
-    background-color: var(--green-soft);
-    color: #0A454B;
+    background-color: var(--gradient-soft);
+    color: var(--violet);
     transform: translateY(-2px);
+    box-shadow: none;
+}
+
+/* Botão fantasma claro, para usar sobre o fundo escuro */
+.btn-ghost-light {
+    background-color: transparent;
+    color: #fff;
+    border: 2px solid rgba(255, 255, 255, .35);
+}
+
+.btn-ghost-light:hover {
+    background-color: rgba(255, 255, 255, .10);
+    border-color: rgba(255, 255, 255, .7);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: none;
 }
 
 header {
@@ -127,6 +191,19 @@ header.hidden {
     transition: transform .45s ease;
 }
 
+/* Header sobre o herói escuro: texto claro */
+header .logo {
+    color: #fff;
+}
+
+header .navlist a {
+    color: #CBD5E1;
+}
+
+header .menu-icon {
+    color: #fff;
+}
+
 .logo {
     font-size: 1.6rem;
     font-weight: 700;
@@ -136,7 +213,11 @@ header.hidden {
 }
 
 .destaque {
-    color: var(--green);
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
 }
 
 .navlist {
@@ -152,11 +233,11 @@ header.hidden {
 }
 
 .navlist a:hover {
-    color: var(--green);
+    color: var(--blue);
 }
 
 .navlist a.active {
-    color: var(--green);
+    color: var(--blue);
 }
 
 .menu-icon {
@@ -167,41 +248,137 @@ header.hidden {
     color: var(--ink);
 }
 
+/* Header fixo ao rolar: vidro branco sobre o conteúdo claro */
 header.sticky {
     background: rgba(255, 255, 255, .92);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--line);
-    box-shadow: 0 4px 24px rgba(16, 24, 40, .06);
+    box-shadow: 0 4px 24px rgba(15, 23, 42, .06);
     padding: 12px 15%;
+}
+
+header.sticky .logo {
+    color: var(--ink);
+}
+
+header.sticky .navlist a {
+    color: var(--muted);
+}
+
+header.sticky .navlist a:hover,
+header.sticky .navlist a.active {
+    color: var(--blue);
+}
+
+header.sticky .menu-icon {
+    color: var(--ink);
 }
 
 .footer {
     width: 100%;
-    padding: 1.5rem 1rem;
-    display: flex;
-    justify-content: space-evenly;
-    align-items: center;
-    color: #667085;
+    padding: 3rem 15% 1.5rem;
+    background: var(--navy);
+    color: #94A3B8;
     font-size: 1rem;
-    text-align: center;
-    flex-wrap: wrap;
-    background: var(--surface);
-    border-top: 1px solid var(--line);
 }
 
-.footer p {
+.footer-inner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.footer-brand .logo {
+    color: #fff;
+}
+
+.footer-brand p {
+    margin-top: .5rem;
+    font-size: .95rem;
+    color: #94A3B8;
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer-nav a {
+    color: #CBD5E1;
+    font-size: .95rem;
+    font-weight: 500;
+    transition: color .3s ease;
+}
+
+.footer-nav a:hover {
+    color: #fff;
+}
+
+.footer-social {
+    display: flex;
+    gap: 1rem;
+}
+
+.footer-social a {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: rgba(255, 255, 255, .06);
+    border: 1px solid rgba(255, 255, 255, .1);
+    color: #CBD5E1;
+    font-size: 1.1rem;
+    transition: all .3s ease;
+}
+
+.footer-social a:hover {
+    background: var(--gradient);
+    color: #fff;
+    border-color: transparent;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-top: 1.5rem;
+    font-size: .9rem;
+}
+
+.footer-bottom p {
     margin: 0;
+}
+
+.footer-bottom .destaque {
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
 }
 
 @media (max-width: 768px) {
     .footer {
-        flex-direction: column;
+        padding: 2.5rem 6% 1.5rem;
     }
 
-    .footer p {
-        margin-bottom: 0.5rem;
-        width: 100%;
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
         text-align: center;
+        align-items: center;
     }
 }

@@ -8,23 +8,47 @@
 
 .about-img {
     text-align: center;
+    position: relative;
+}
+
+.about-img::before {
+    content: "";
+    position: absolute;
+    width: 80%;
+    aspect-ratio: 1;
+    max-width: 22rem;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background: var(--gradient);
+    opacity: .12;
+    border-radius: 50%;
+    filter: blur(40px);
+    z-index: 0;
 }
 
 .about-img img {
+    position: relative;
+    z-index: 1;
     width: 100%;
     max-width: 22rem;
     aspect-ratio: 1;
     object-fit: cover;
     object-position: center 20%;
-    border-radius: 50%;
-    border: 6px solid var(--green-soft);
-    box-shadow: 0 20px 40px rgba(18, 53, 36, .14);
+    border-radius: 24px;
+    border: 6px solid #fff;
+    box-shadow: 0 24px 48px rgba(15, 23, 42, .14);
+}
+
+.about-text .eyebrow {
+    text-align: left;
 }
 
 .about-text h2 {
     font-size: 2.5rem;
     line-height: 1.1;
-    color: var(--forest);
+    color: var(--ink);
+    margin-bottom: .4rem;
 }
 
 .about-text h4 {
@@ -32,7 +56,7 @@
     font-weight: 600;
     color: var(--muted);
     line-height: 1.7;
-    margin: 15px 0 30px;
+    margin: 0 0 1.2rem;
 }
 
 .about-text p {
@@ -41,55 +65,47 @@
     line-height: 1.8;
 }
 
-.tech-title {
-    margin-top: 2.5rem;
-    margin-bottom: 1.2rem;
-    font-size: 1rem;
+/* Cartão de informações (modelo James Carter) */
+.about-info {
+    margin-top: 2rem;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+}
+
+.about-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: .8rem;
+}
+
+.about-info-icon {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--gradient);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-size: 1.05rem;
+}
+
+.about-info-item strong {
+    display: block;
+    font-size: .85rem;
     font-weight: 700;
-    letter-spacing: .08em;
-    text-transform: uppercase;
     color: var(--ink);
+    margin-bottom: .15rem;
 }
 
-.stacks {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 1.4rem;
-}
-
-.card-tech {
-    width: 84px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: .5rem;
-    transition: transform 0.3s ease;
-}
-
-.card-tech img {
-    width: 64px;
-    height: 64px;
-    object-fit: contain;
-    /* Os ícones são brancos (feitos para o tema escuro): o círculo verde escuro devolve o contraste. */
-    background: var(--green-dark);
-    border-radius: 50%;
-    padding: 14px;
-    transition: transform 0.3s ease;
-}
-
-.card-tech span {
-    font-size: .8rem;
-    font-weight: 600;
+.about-info-item div span {
+    font-size: .9rem;
     color: var(--muted);
-    text-align: center;
-}
-
-.card-tech:hover {
-    transform: translateY(-4px);
-}
-
-.card-tech:hover img {
-    transform: scale(1.12);
+    line-height: 1.4;
+    word-break: break-word;
 }

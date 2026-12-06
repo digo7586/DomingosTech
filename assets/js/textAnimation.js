@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', function() {
     const typedTextSpan = document.querySelector(".texto-animado");
+    if (!typedTextSpan) return;
     const textArray = ["Freelancer", "Designer", "Web"];
     const typingDelay = 100;
     const erasingDelay = 150;

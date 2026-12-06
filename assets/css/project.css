@@ -9,28 +9,60 @@ section {
 /* PROJECTS =================== */
 #projects {
     overflow: hidden;
-    background: var(--surface);
+    background: var(--bg);
     position: relative;
     min-height: 500px;
 }
 
-#projects .main-text {
-    text-align: center;
-    margin-bottom: 3.5rem;
+#projects .wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-#projects .main-text h3 {
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: var(--forest);
+#projects .section-head {
+    margin-bottom: 2rem;
+}
+
+/* Filtros (modelo PixelCraft) */
+.project-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-bottom: 3rem;
+}
+
+.filter-btn {
+    font-family: var(--fonte), sans-serif;
+    font-size: .95rem;
+    font-weight: 600;
+    padding: .6rem 1.4rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--muted);
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.filter-btn:hover {
+    border-color: var(--blue);
+    color: var(--blue);
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background: var(--gradient);
+    border-color: transparent;
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(124, 58, 237, .3);
 }
 
 #projects .cards {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
+    align-items: stretch;
 }
 
 #projects .card {
@@ -39,13 +71,19 @@ section {
     border: 1px solid var(--line);
     border-radius: 24px;
     overflow: hidden;
-    box-shadow: 0 10px 30px rgba(16, 24, 40, .06);
-    transition: transform .3s ease, box-shadow .3s ease;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, .06);
+    transition: transform .3s ease, box-shadow .3s ease, opacity .3s ease;
+    display: flex;
+    flex-direction: column;
 }
 
 #projects .card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 20px 40px rgba(16, 24, 40, .10);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, .12);
+}
+
+#projects .card.is-hidden {
+    display: none;
 }
 
 #projects .image img {
@@ -63,20 +101,24 @@ section {
 
 #projects .text {
     padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
 }
 
 #projects .text h3 {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
     font-weight: 700;
     color: var(--ink);
     margin-bottom: .35rem;
 }
 
 #projects .text h4 {
-    font-size: 1rem;
+    font-size: .98rem;
     font-weight: 500;
     color: var(--muted);
     margin-bottom: 1rem;
+    line-height: 1.5;
 }
 
 .tech-tags {
@@ -87,8 +129,8 @@ section {
 }
 
 .tech-tag {
-    background: var(--green-soft);
-    color: #0A454B;
+    background: var(--gradient-soft);
+    color: #3730A3;
     font-size: .8rem;
     font-weight: 600;
     padding: .35rem .8rem;
@@ -100,6 +142,7 @@ section {
     flex-wrap: wrap;
     gap: .75rem;
     align-items: center;
+    margin-top: auto;
 }
 
 .project-actions .btn {
@@ -108,23 +151,26 @@ section {
 }
 
 .badge-soon {
-    background: #f2f4f7;
-    color: #667085;
+    background: #F1F5F9;
+    color: #64748B;
     font-size: .85rem;
     font-weight: 600;
     padding: .6rem 1.1rem;
     border-radius: 999px;
 }
 
-@media (min-width: 1080px) {
-    section#projects .wrapper .cards {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-        gap: 2.5rem;
-        align-items: stretch;
+@media (max-width: 1100px) {
+    #projects .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    #projects .cards {
+        grid-template-columns: 1fr;
     }
 
-    #projects .main-text h3 {
-        font-size: 2.8rem;
+    #projects .section-head h3 {
+        font-size: 2rem;
     }
 }
