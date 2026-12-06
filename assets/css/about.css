@@ -69,9 +69,13 @@
 }
 
 .card-tech img {
-    width: 52px;
-    height: 52px;
+    width: 64px;
+    height: 64px;
     object-fit: contain;
+    /* Os ícones são brancos (feitos para o tema escuro): o círculo verde escuro devolve o contraste. */
+    background: var(--green-dark);
+    border-radius: 50%;
+    padding: 14px;
     transition: transform 0.3s ease;
 }
 
