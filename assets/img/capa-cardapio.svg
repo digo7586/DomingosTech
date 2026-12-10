@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Capa do sistema Cardápio Online - cardápio e pedidos para restaurantes">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FAF8F5"/>
+      <stop offset="1" stop-color="#FFF3D6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="1150" cy="110" r="140" fill="#F6A91B" opacity="0.35"/>
+  <circle cx="80" cy="660" r="120" fill="#F6A91B" opacity="0.2"/>
+  <circle cx="130" cy="110" r="8" fill="#2563EB"/>
+  <circle cx="700" cy="660" r="7" fill="#2563EB"/>
+  <circle cx="760" cy="100" r="8" fill="#F6A91B"/>
+  <!-- texto -->
+  <text x="80" y="230" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#8A5A0B">SISTEMA • PEDIDOS ONLINE</text>
+  <text x="80" y="330" font-family="Verdana, Geneva, sans-serif" font-size="76" font-weight="700" fill="#1C1917">Cardápio</text>
+  <text x="80" y="415" font-family="Verdana, Geneva, sans-serif" font-size="76" font-weight="700" fill="#D9930D">Online.</text>
+  <text x="80" y="485" font-family="Verdana, Geneva, sans-serif" font-size="26" fill="#8A7A6B">Cardápio e pedidos para o seu restaurante.</text>
+  <rect x="80" y="530" width="280" height="62" rx="31" fill="#F6A91B"/>
+  <text x="220" y="570" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" fill="#1C1917" text-anchor="middle">Ver demonstração</text>
+  <!-- celular com o cardápio -->
+  <g transform="translate(830 130)">
+    <rect x="0" y="0" width="270" height="500" rx="38" fill="#1C1917"/>
+    <rect x="14" y="14" width="242" height="472" rx="28" fill="#FAF8F5"/>
+    <rect x="14" y="14" width="242" height="86" rx="28" fill="#F6A91B"/>
+    <rect x="14" y="72" width="242" height="28" fill="#F6A91B"/>
+    <text x="135" y="52" font-family="Verdana, Geneva, sans-serif" font-size="26" font-weight="700" fill="#1C1917" text-anchor="middle">Pizzaria Konoha</text>
+    <text x="135" y="84" font-family="Verdana, Geneva, sans-serif" font-size="15" fill="#5C4A1A" text-anchor="middle">Aberto • entrega em 40 min</text>
+    <g font-family="Verdana, Geneva, sans-serif">
+      <circle cx="52" cy="150" r="26" fill="#FFE9B8"/>
+      <text x="52" y="159" font-size="22" text-anchor="middle" fill="#8A5A0B">🍕</text>
+      <text x="92" y="146" font-size="19" font-weight="700" fill="#1C1917">Pizza Calabresa</text>
+      <text x="92" y="170" font-size="16" fill="#8A7A6B">R$ 32,90</text>
+      <circle cx="52" cy="225" r="26" fill="#FFE9B8"/>
+      <text x="52" y="234" font-size="22" text-anchor="middle" fill="#8A5A0B">🍔</text>
+      <text x="92" y="221" font-size="19" font-weight="700" fill="#1C1917">Smash Duplo</text>
+      <text x="92" y="245" font-size="16" fill="#8A7A6B">R$ 24,00</text>
+      <circle cx="52" cy="300" r="26" fill="#FFE9B8"/>
+      <text x="52" y="309" font-size="22" text-anchor="middle" fill="#8A5A0B">🥤</text>
+      <text x="92" y="296" font-size="19" font-weight="700" fill="#1C1917">Refrigerante</text>
+      <text x="92" y="320" font-size="16" fill="#8A7A6B">R$ 6,00</text>
+    </g>
+    <rect x="34" y="380" width="202" height="56" rx="28" fill="#F6A91B"/>
+    <text x="135" y="416" font-family="Verdana, Geneva, sans-serif" font-size="21" font-weight="700" fill="#1C1917" text-anchor="middle">Fazer pedido</text>
+    <rect x="105" y="452" width="60" height="8" rx="4" fill="#E8E0D5"/>
+  </g>
+</svg>
