@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Capa da landing page Josue Ferreira - Soluções em Eletrodomésticos">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF8E1"/>
+      <stop offset="1" stop-color="#FFE9B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="1150" cy="110" r="140" fill="#F6A91B" opacity="0.35"/>
+  <circle cx="80" cy="660" r="120" fill="#F6A91B" opacity="0.2"/>
+  <circle cx="130" cy="110" r="8" fill="#2563EB"/>
+  <circle cx="700" cy="660" r="7" fill="#2563EB"/>
+  <circle cx="760" cy="100" r="8" fill="#F6A91B"/>
+  <!-- texto -->
+  <text x="80" y="230" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#8A5A0B">CONSERTOS • OFICINA</text>
+  <text x="80" y="330" font-family="Verdana, Geneva, sans-serif" font-size="76" font-weight="700" fill="#2563EB">Josue Ferreira</text>
+  <text x="80" y="415" font-family="Verdana, Geneva, sans-serif" font-size="46" font-weight="700" fill="#1F2937">Conserto de</text>
+  <text x="80" y="475" font-family="Verdana, Geneva, sans-serif" font-size="46" font-weight="700" fill="#1F2937">eletrodomésticos.</text>
+  <text x="80" y="530" font-family="Verdana, Geneva, sans-serif" font-size="26" fill="#8A7A6B">Orçamento rápido pelo WhatsApp.</text>
+  <rect x="80" y="570" width="260" height="62" rx="31" fill="#F6A91B"/>
+  <text x="210" y="610" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" fill="#1C1917" text-anchor="middle">Pedir orçamento</text>
+  <!-- ventilador de mesa -->
+  <g transform="translate(830 170)">
+    <ellipse cx="160" cy="430" rx="150" ry="20" fill="#FFFFFF" opacity="0.7"/>
+    <rect x="140" y="380" width="40" height="55" rx="8" fill="#1F2937"/>
+    <rect x="60" y="425" width="200" height="16" rx="8" fill="#1F2937"/>
+    <circle cx="160" cy="230" r="165" fill="#2563EB"/>
+    <circle cx="160" cy="230" r="140" fill="#FFFFFF"/>
+    <g fill="#F6A91B">
+      <path d="M160 230 L160 110 A120 120 0 0 1 264 170 Z"/>
+      <path d="M160 230 L264 290 A120 120 0 0 1 160 350 Z"/>
+      <path d="M160 230 L56 290 A120 120 0 0 1 56 170 Z"/>
+    </g>
+    <circle cx="160" cy="230" r="34" fill="#1F2937"/>
+    <circle cx="160" cy="230" r="16" fill="#F6A91B"/>
+    <g stroke="#2563EB" stroke-width="6" fill="none" opacity="0.5">
+      <circle cx="160" cy="230" r="120"/>
+      <circle cx="160" cy="230" r="95"/>
+    </g>
+    <!-- raio -->
+    <path d="M330 30 L300 90 L322 90 L296 150 L352 78 L326 78 L352 30 Z" fill="#F6A91B" stroke="#1C1917" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>
