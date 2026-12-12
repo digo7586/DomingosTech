@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Capa Controle de Entregas">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFBEB"/><stop offset="1" stop-color="#FEF3C7"/></linearGradient></defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="1120" cy="90" r="170" fill="#16A078" opacity="0.3"/>
+  <circle cx="90" cy="690" r="130" fill="#16A078" opacity="0.18"/>
+  <text x="80" y="215" font-family="Verdana, Geneva, sans-serif" font-size="24" font-weight="700" letter-spacing="4" fill="#16A078">SISTEMA • ENTREGAS</text>
+  <text x="80" y="315" font-family="Verdana, Geneva, sans-serif" font-size="72" font-weight="700" fill="#1F2937">Controle de</text>
+  <text x="80" y="397" font-family="Verdana, Geneva, sans-serif" font-size="72" font-weight="700" fill="#16A078">Entregas</text>
+  <text x="80" y="470" font-family="Verdana, Geneva, sans-serif" font-size="28" fill="#57534E">Pacotes, quinzenas e combustível em um só lugar.</text>
+  <rect x="80" y="540" width="300" height="70" rx="35" fill="#16A078"/>
+  <text x="230" y="585" font-family="Verdana, Geneva, sans-serif" font-size="26" font-weight="700" fill="#0B1220" text-anchor="middle">Ver sistema</text>
+</svg>
