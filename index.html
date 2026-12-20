@@ -82,7 +82,7 @@
 
                     <div class="home-stats" data-aos="fade-up" data-aos-duration="2400">
                         <div class="home-stat">
-                            <strong>8</strong>
+                            <strong>13</strong>
                             <span>projetos</span>
                         </div>
                         <div class="home-stat">
@@ -332,6 +332,56 @@
                             </div>
                         </div>
                     </div>
+
+                    <div class="card left" data-category="landing" data-aos="fade-right" data-aos-duration="2500">
+                        <div class="image"><a target="_blank" href="https://cardapio-online-anuncio.onrender.com/"><img src="./assets/img/capa-anuncio-cardapio.svg" alt="Capa da página de vendas do Cardápio Online"></a></div>
+                        <div class="text">
+                            <h3><span style="color: #F6A91B;">Cardápio Online</span> — Anúncio</h3>
+                            <h4>Página de vendas do Cardápio Online, com temas para cada ramo de negócio.</h4>
+                            <div class="tech-tags"><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span></div>
+                            <div class="project-actions"><a class="btn" target="_blank" href="https://cardapio-online-anuncio.onrender.com/">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="card left" data-category="site" data-aos="fade-left" data-aos-duration="2500">
+                        <div class="image"><a target="_blank" href="https://spd-car-funilaria.onrender.com/"><img src="./assets/img/capa-spd-car.svg" alt="Capa do modelo SPD CAR Funilaria e Pintura"></a></div>
+                        <div class="text">
+                            <h3><span style="color: #DC2626;">SPD CAR</span> Funilaria</h3>
+                            <h4>Modelo de site para funilaria e pintura, com orçamento pelo WhatsApp.</h4>
+                            <div class="tech-tags"><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span></div>
+                            <div class="project-actions"><a class="btn" target="_blank" href="https://spd-car-funilaria.onrender.com/">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="card left" data-category="site" data-aos="fade-right" data-aos-duration="2500">
+                        <div class="image"><a target="_blank" href="https://ams-ar-condicionado.onrender.com/"><img src="./assets/img/capa-ams.svg" alt="Capa do site AMS Ar Condicionado"></a></div>
+                        <div class="text">
+                            <h3><span style="color: #38BDF8;">AMS</span> Ar Condicionado</h3>
+                            <h4>Site para ar-condicionado automotivo, insulfilm e elétrica, com contato pelo WhatsApp.</h4>
+                            <div class="tech-tags"><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span></div>
+                            <div class="project-actions"><a class="btn" target="_blank" href="https://ams-ar-condicionado.onrender.com/">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="card left" data-category="site" data-aos="fade-left" data-aos-duration="2500">
+                        <div class="image"><a target="_blank" href="https://rouxinol-petshop.onrender.com/"><img src="./assets/img/capa-rouxinol.svg" alt="Capa do modelo Rouxinol Petshop"></a></div>
+                        <div class="text">
+                            <h3><span style="color: #2563EB;">Rouxinol</span> Petshop</h3>
+                            <h4>Modelo de site e catálogo online para petshop, com pedido e delivery pelo WhatsApp.</h4>
+                            <div class="tech-tags"><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span></div>
+                            <div class="project-actions"><a class="btn" target="_blank" href="https://rouxinol-petshop.onrender.com/">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="card left" data-category="site" data-aos="fade-right" data-aos-duration="2500">
+                        <div class="image"><a target="_blank" href="https://vulcao-vidros-tapecaria.onrender.com/"><img src="./assets/img/capa-vulcao.svg" alt="Capa do modelo Vulcão Vidros e Tapeçaria"></a></div>
+                        <div class="text">
+                            <h3><span style="color: #F26722;">Vulcão</span> Vidros e Tapeçaria</h3>
+                            <h4>Modelo de site para vidros e tapeçaria automotiva, com orçamento pelo WhatsApp.</h4>
+                            <div class="tech-tags"><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span></div>
+                            <div class="project-actions"><a class="btn" target="_blank" href="https://vulcao-vidros-tapecaria.onrender.com/">Ver site <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -414,6 +464,162 @@
     <script src="assets/js/headerAnimation.js"></script>
     <script src="assets/js/textAnimation.js"></script>
     <script src="assets/js/projectFilter.js"></script>
+
+<!-- DT-MOTION-V2: GSAP + Three.js, palco 3D do ramo (fallback total) -->
+<style>
+.dt-motion-stage{position:absolute;right:18px;bottom:92px;width:clamp(138px,20vw,208px);aspect-ratio:1;border-radius:30px;overflow:hidden;z-index:30;pointer-events:none;border:1px solid rgba(132,204,22,.5);background:radial-gradient(circle at 30% 20%,rgba(34,211,238,.42) 0,transparent 55%),linear-gradient(145deg,#0a0f1e,#12304a);box-shadow:0 24px 60px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.22)}
+.dt-motion-stage canvas{display:block;width:100%;height:100%}
+.dt-motion-stage:after{content:"";position:absolute;inset:auto 14% 10px;height:16px;border-radius:50%;background:rgba(0,0,0,.28);filter:blur(8px)}
+@media(max-width:640px){.dt-motion-stage{right:12px;bottom:86px;width:126px;border-radius:24px}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  var CFG={"tipo": "nodes", "hero": ".home", "cor1": 2282478, "cor2": 8702998, "cor3": 2450411, "entrada": false, "reveal": false};
+  var reduzido=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function acharHero(){
+    var sels=CFG.hero.split(',');
+    for(var i=0;i<sels.length;i++){var el=document.querySelector(sels[i].trim());if(el)return el;}
+    return document.querySelector('main section, body section, header');
+  }
+  function iniciar(){
+    var hero=acharHero(); if(!hero) return false;
+    if(hero.querySelector('.dt-motion-stage')) return true;
+    if(getComputedStyle(hero).position==='static') hero.style.position='relative';
+    var palco=document.createElement('div');
+    palco.className='dt-motion-stage'; palco.setAttribute('aria-hidden','true');
+    hero.appendChild(palco);
+
+    if(window.gsap && !reduzido){
+      if(window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
+      gsap.from(palco,{y:34,scale:.82,opacity:0,rotate:4,duration:1,ease:'back.out(1.5)',delay:.25,clearProps:'opacity'});
+      gsap.to(palco,{y:-10,duration:2.6,ease:'sine.inOut',yoyo:true,repeat:-1,delay:1.3});
+      if(CFG.entrada){
+        var alvos=hero.querySelectorAll('h1,h2,.hero p,.lead,.hero-lead,.hero-ctas,.hero-cta,.btn');
+        alvos=Array.prototype.filter.call(alvos,function(el){return !el.closest('.dt-motion-stage')&&!el.hasAttribute('data-aos');});
+        if(alvos.length) gsap.from(alvos,{y:26,opacity:0,duration:.85,ease:'power3.out',stagger:.08,clearProps:'transform,opacity'});
+      }
+      if(CFG.reveal && window.ScrollTrigger){
+        gsap.utils.toArray('section').forEach(function(sec){
+          if(sec===hero||sec.contains(hero)) return;
+          var itens=sec.querySelectorAll('.card:not([data-aos]):not(.rv),.demo-card,.price-card,.service-card,.feature-card');
+          if(itens.length) gsap.from(itens,{y:30,opacity:0,duration:.75,ease:'power3.out',stagger:.07,clearProps:'transform,opacity',scrollTrigger:{trigger:sec,start:'top 82%',once:true}});
+        });
+      }
+    }
+
+    import('https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js').then(function(THREE){
+      var renderer;
+      try{renderer=new THREE.WebGLRenderer({alpha:true,antialias:true});}
+      catch(e){palco.remove();return;}
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.6));
+      palco.appendChild(renderer.domElement);
+      var cena=new THREE.Scene();
+      var camera=new THREE.PerspectiveCamera(42,1,.1,100); camera.position.set(0,.25,7.2);
+      cena.add(new THREE.HemisphereLight(0xffffff,0x223044,1.5));
+      var luz=new THREE.DirectionalLight(0xffffff,2.4); luz.position.set(3,5,5); cena.add(luz);
+      var luz2=new THREE.PointLight(CFG.cor2,18,12); luz2.position.set(-3,-2,3); cena.add(luz2);
+      function mat(cor,o){o=o||{};return new THREE.MeshStandardMaterial({color:cor,roughness:o.rough==null?.34:o.rough,metalness:o.metal==null?.28:o.metal,transparent:!!o.alpha,opacity:o.alpha||1,flatShading:!!o.flat,emissive:o.emissive||0x000000,emissiveIntensity:o.ei||0});}
+      function mesh(geo,material,x,y,z){var m=new THREE.Mesh(geo,material);m.position.set(x||0,y||0,z||0);return m;}
+      var g=new THREE.Group(); cena.add(g);
+      var A=mat(CFG.cor1),B=mat(CFG.cor2,{rough:.25,metal:.45}),C=mat(CFG.cor3,{rough:.45,metal:.12});
+      var tipo=CFG.tipo;
+      if(tipo==='gear'){
+        g.add(mesh(new THREE.TorusGeometry(1.05,.3,18,48),A));
+        for(var i=0;i<8;i++){var a=i*Math.PI/4;var d=mesh(new THREE.BoxGeometry(.42,.55,.5),B,Math.cos(a)*1.32,Math.sin(a)*1.32,0);d.rotation.z=a;g.add(d);}
+        var hub=mesh(new THREE.CylinderGeometry(.42,.42,.62,28),C);hub.rotation.x=Math.PI/2;g.add(hub);
+      }else if(tipo==='dumbbell'){
+        var barra=mesh(new THREE.CylinderGeometry(.13,.13,3.1,20),C);barra.rotation.z=Math.PI/2;g.add(barra);
+        [[-1.18,.78,A],[-.88,.62,B],[.88,.62,B],[1.18,.78,A]].forEach(function(p){var plate=mesh(new THREE.CylinderGeometry(p[1],p[1],.28,36),p[2],p[0],0,0);plate.rotation.z=Math.PI/2;g.add(plate);});
+        g.rotation.z=-.18;
+      }else if(tipo==='glass'){
+        var vidro=mat(CFG.cor1,{alpha:.38,rough:.08,metal:.05});
+        [-.55,0,.55].forEach(function(x,i){var p=mesh(new THREE.BoxGeometry(1.05,2.15,.07),vidro,x,(i-1)*.12,-Math.abs(i-1)*.18);p.rotation.y=(i-1)*.28;g.add(p);
+          var topo=mesh(new THREE.BoxGeometry(1.12,.09,.1),i===1?B:A,x,1.1+(i-1)*.12,-Math.abs(i-1)*.18);topo.rotation.y=(i-1)*.28;g.add(topo);});
+        var brilho=mesh(new THREE.BoxGeometry(.16,1.8,.03),mat(0xffffff,{alpha:.75,rough:.1}),-.18,0,.12);brilho.rotation.z=.45;g.add(brilho);
+      }else if(tipo==='cake'){
+        [[1.25,.55,-.72,A],[1.02,.5,-.2,B],[.78,.48,.3,C]].forEach(function(p){g.add(mesh(new THREE.CylinderGeometry(p[0],p[0],p[1],42),p[2],0,p[1-1+1]-.72+ (p===undefined?0:0),0));});
+        g.children[0].position.y=-.72;g.children[1].position.y=-.2;g.children[2].position.y=.3;
+        g.add(mesh(new THREE.SphereGeometry(.24,24,18),mat(0xd90429,{rough:.18}),0,.72,0));
+        var cab=mesh(new THREE.CylinderGeometry(.025,.025,.45,8),mat(0x2d6a4f),.1,.95,0);cab.rotation.z=-.4;g.add(cab);
+      }else if(tipo==='candles'){
+        [[-1.05,.75,0xef476f],[-.35,1.25,CFG.cor1],[.35,.95,0xef476f],[1.05,1.65,CFG.cor1]].forEach(function(p){
+          g.add(mesh(new THREE.BoxGeometry(.42,p[1],.42),mat(p[2],{rough:.3}),p[0],p[1]/2-.85,0));
+          g.add(mesh(new THREE.CylinderGeometry(.035,.035,p[1]+.65,8),C,p[0],p[1]/2-.85,0));});
+        var pts=[new THREE.Vector3(-1.35,-.25,.35),new THREE.Vector3(-.45,.25,.35),new THREE.Vector3(.25,.05,.35),new THREE.Vector3(1.35,1.05,.35)];
+        g.add(mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),32,.045,8),B));
+      }else if(tipo==='paw'){
+        var pad=mesh(new THREE.SphereGeometry(.82,32,22),A,0,-.48,0);pad.scale.set(1.12,.82,.42);g.add(pad);
+        [[-1.02,.28],[-.38,.72],[.38,.72],[1.02,.28]].forEach(function(p,i){var dedo=mesh(new THREE.SphereGeometry(.34,24,18),i%2?B:A,p[0],p[1],0);dedo.scale.set(.82,1.08,.42);g.add(dedo);});
+      }else if(tipo==='bird'){
+        var corpo=mesh(new THREE.SphereGeometry(.95,36,26),A,0,-.18,0);corpo.scale.set(1.08,.88,.78);g.add(corpo);
+        g.add(mesh(new THREE.SphereGeometry(.58,32,24),B,.72,.55,.12));
+        var bico=mesh(new THREE.ConeGeometry(.24,.62,22),mat(0xff8c00),1.38,.48,.18);bico.rotation.z=-Math.PI/2;g.add(bico);
+        var asa=mesh(new THREE.SphereGeometry(.62,28,20),C,-.18,-.05,.62);asa.scale.set(1.15,.55,.22);asa.rotation.z=-.45;g.add(asa);
+        var cauda=mesh(new THREE.ConeGeometry(.42,1.15,20),B,-1.12,-.38,0);cauda.rotation.z=1.15;g.add(cauda);
+        g.add(mesh(new THREE.SphereGeometry(.09,16,12),mat(0x101828),.98,.72,.58));
+      }else if(tipo==='snow'){
+        for(var j=0;j<6;j++){var ang=j*Math.PI/3;var eixo=mesh(new THREE.CylinderGeometry(.07,.07,2.55,12),A);eixo.rotation.z=ang;g.add(eixo);
+          [0.72,1.08].forEach(function(r){[-1,1].forEach(function(s){var ramo=mesh(new THREE.CylinderGeometry(.045,.045,.58,10),B,Math.cos(ang+Math.PI/2)*r*s*0+Math.sin(ang)*r,Math.cos(ang)*r,0);ramo.rotation.z=ang+s*.72;ramo.position.x=-Math.sin(ang)*r;ramo.position.y=Math.cos(ang)*r;g.add(ramo);});});}
+        g.add(mesh(new THREE.SphereGeometry(.3,24,18),C));
+      }else if(tipo==='metal'){
+        g.add(mesh(new THREE.TorusKnotGeometry(.86,.29,130,18),mat(CFG.cor1,{rough:.2,metal:.78})));
+        var anel=mesh(new THREE.TorusGeometry(1.48,.035,10,90),B);anel.rotation.x=1.15;g.add(anel);
+      }else if(tipo==='globe'){
+        g.add(mesh(new THREE.SphereGeometry(1.12,36,24),mat(CFG.cor1,{alpha:.3,rough:.15})));
+        g.add(mesh(new THREE.SphereGeometry(1.14,20,14),new THREE.MeshBasicMaterial({color:CFG.cor2,wireframe:true,transparent:true,opacity:.55})));
+        var orbita=mesh(new THREE.TorusGeometry(1.62,.035,10,100),B);orbita.rotation.x=1.25;orbita.rotation.y=.35;g.add(orbita);
+        var aviao=mesh(new THREE.ConeGeometry(.2,.72,18),C,1.45,.72,.25);aviao.rotation.z=-1.05;g.add(aviao);
+      }else if(tipo==='code'){
+        var painel=mesh(new THREE.BoxGeometry(2.35,1.65,.14),mat(CFG.cor3,{rough:.25,metal:.35}),0,0,0);g.add(painel);
+        g.add(mesh(new THREE.BoxGeometry(2.35,.28,.16),A,0,.69,.02));
+        [[-.55,.32,1.05,B],[ -.35,-.02,1.45,C],[-.65,-.36,.85,B]].forEach(function(p){g.add(mesh(new THREE.BoxGeometry(p[2],.11,.05),p[3],p[0],p[1],.11));});
+        var cursor=mesh(new THREE.ConeGeometry(.17,.48,18),B,.82,-.55,.22);cursor.rotation.z=2.65;g.add(cursor);
+        g.rotation.y=-.18;g.rotation.x=.06;
+      }else{ /* nodes */
+        g.add(mesh(new THREE.IcosahedronGeometry(1.02,1),new THREE.MeshBasicMaterial({color:CFG.cor1,wireframe:true,transparent:true,opacity:.72})));
+        g.add(mesh(new THREE.IcosahedronGeometry(.62,0),mat(CFG.cor2,{flat:true,rough:.25})));
+        for(var k=0;k<7;k++){var aa=k/7*Math.PI*2;g.add(mesh(new THREE.SphereGeometry(.13,18,14),k%2?A:B,Math.cos(aa)*1.48,Math.sin(aa)*1.05,Math.sin(aa*2)*.35));}
+        var orb=mesh(new THREE.TorusGeometry(1.5,.025,8,90),C);orb.rotation.x=1.2;g.add(orb);
+      }
+      var N=180,pos=new Float32Array(N*3);
+      for(var q=0;q<N;q++){pos[q*3]=(Math.random()-.5)*5.4;pos[q*3+1]=(Math.random()-.5)*4.4;pos[q*3+2]=(Math.random()-.5)*2-1;}
+      var pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+      cena.add(new THREE.Points(pg,new THREE.PointsMaterial({color:CFG.cor2,size:.045,transparent:true,opacity:.8})));
+
+      function medir(){var w=palco.clientWidth||160,h=palco.clientHeight||160;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();renderer.render(cena,camera);}
+      medir();window.addEventListener('resize',medir);
+      if(reduzido){renderer.render(cena,camera);return;}
+      if(window.gsap){
+        gsap.from(g.scale,{x:.55,y:.55,z:.55,duration:1.25,ease:'back.out(1.6)',delay:.35});
+        gsap.to(g.position,{y:.16,duration:2.2,ease:'sine.inOut',yoyo:true,repeat:-1});
+        if(window.ScrollTrigger) ScrollTrigger.create({trigger:hero,start:'top top',end:'bottom top',scrub:true,onUpdate:function(self){g.rotation.z=self.progress*.65;}});
+      }
+      var visivel=true,ultimo=performance.now(),alvoX=0,alvoY=0;
+      new IntersectionObserver(function(es){visivel=es[0].isIntersecting;}).observe(palco);
+      window.addEventListener('pointermove',function(e){alvoX=(e.clientX/window.innerWidth-.5)*.55;alvoY=(e.clientY/window.innerHeight-.5)*.35;},{passive:true});
+      renderer.setAnimationLoop(function(agora){
+        var dt=Math.min((agora-ultimo)/1000,.05);ultimo=agora;
+        if(!visivel||document.hidden)return;
+        g.rotation.y+=dt*.48;
+        g.rotation.x+=(alvoY-g.rotation.x)*.045;
+        camera.position.x+=(alvoX-camera.position.x)*.045;
+        camera.lookAt(0,0,0);
+        renderer.render(cena,camera);
+      });
+    }).catch(function(){palco.remove();});
+    return true;
+  }
+  if(!iniciar()){
+    var tentativas=0;
+    var obs=new MutationObserver(function(){if(iniciar()||++tentativas>40)obs.disconnect();});
+    obs.observe(document.body,{childList:true,subtree:true});
+    setTimeout(function(){obs.disconnect();},6000);
+  }
+})();
+</script>
+<!-- /DT-MOTION-V2 -->
 </body>
 
 </html>
