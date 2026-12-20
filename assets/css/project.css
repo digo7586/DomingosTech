@@ -162,15 +162,116 @@ section {
 @media (max-width: 1100px) {
     #projects .cards {
         grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
     }
 }
 
-@media (max-width: 640px) {
+@media (min-width: 900px) and (max-width: 1100px) {
     #projects .cards {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.25rem;
+    }
+}
+
+/* Celular: projetos lado a lado, dois por linha, cards compactos e alinhados.
+   Em lista única a seção ficava longa demais com 13 projetos. */
+@media (max-width: 640px) {
+    #projects .section-head {
+        margin-bottom: 1.25rem;
     }
 
     #projects .section-head h3 {
-        font-size: 2rem;
+        font-size: 1.9rem;
+    }
+
+    .project-filters {
+        gap: .5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .filter-btn {
+        min-height: 44px;
+        padding: .5rem 1rem;
+        font-size: .88rem;
+    }
+
+    #projects .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: .85rem;
+    }
+
+    #projects .card {
+        border-radius: 18px;
+        box-shadow: 0 6px 18px rgba(15, 23, 42, .07);
+        min-width: 0;
+    }
+
+    #projects .card:hover {
+        transform: none;
+    }
+
+    #projects .image a {
+        display: block;
+    }
+
+    #projects .image img {
+        aspect-ratio: 4 / 3;
+    }
+
+    #projects .text {
+        padding: .85rem;
+    }
+
+    #projects .text h3 {
+        font-size: 1rem;
+        line-height: 1.25;
+        min-height: 2.5em;
+        margin-bottom: .3rem;
+        overflow-wrap: break-word;
+    }
+
+    #projects .text h4 {
+        font-size: .82rem;
+        line-height: 1.45;
+        margin-bottom: .7rem;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .tech-tags {
+        gap: .35rem;
+        margin-bottom: .8rem;
+    }
+
+    .tech-tag {
+        font-size: .68rem;
+        padding: .22rem .55rem;
+    }
+
+    .project-actions .btn {
+        width: 100%;
+        min-height: 44px;
+        padding: .55rem .5rem;
+        font-size: .88rem;
+    }
+}
+
+@media (max-width: 360px) {
+    #projects .cards {
+        gap: .65rem;
+    }
+
+    #projects .text {
+        padding: .7rem;
+    }
+
+    #projects .text h3 {
+        font-size: .94rem;
+    }
+
+    #projects .text h4 {
+        font-size: .78rem;
     }
 }
