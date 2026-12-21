@@ -466,6 +466,100 @@
     <script src="assets/js/textAnimation.js"></script>
     <script src="assets/js/projectFilter.js"></script>
 
+    <!-- DT-PARTICULAS: pontinhos flutuando atras do hero (pedido do Diegoo, 21/12/2026) -->
+    <style>
+        .dt-particulas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .home-inner {
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+    <script>
+        (function () {
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            var home = document.querySelector('.home');
+            if (!home) return;
+            var canvas = document.createElement('canvas');
+            canvas.className = 'dt-particulas';
+            canvas.setAttribute('aria-hidden', 'true');
+            home.insertBefore(canvas, home.firstChild);
+            var ctx = canvas.getContext('2d');
+            if (!ctx) { canvas.remove(); return; }
+            var cores = ['96,165,250', '167,139,250', '59,130,246', '124,58,237'];
+            var particulas = [], largura = 0, altura = 0, rodando = false, visivel = true, raf = null;
+            function dimensionar() {
+                var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+                largura = home.clientWidth; altura = home.clientHeight;
+                canvas.width = largura * dpr; canvas.height = altura * dpr;
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                var qtd = Math.min(90, Math.max(40, Math.round(largura / 12)));
+                particulas = [];
+                for (var i = 0; i < qtd; i++) {
+                    particulas.push({
+                        x: Math.random() * largura,
+                        y: Math.random() * altura,
+                        r: 0.8 + Math.random() * 1.9,
+                        vx: (Math.random() - 0.5) * 0.22,
+                        vy: -(0.08 + Math.random() * 0.28),
+                        cor: cores[i % cores.length],
+                        fase: Math.random() * Math.PI * 2,
+                        brilho: 0.35 + Math.random() * 0.5
+                    });
+                }
+            }
+            function desenhar(t) {
+                ctx.clearRect(0, 0, largura, altura);
+                for (var i = 0; i < particulas.length; i++) {
+                    var p = particulas[i];
+                    p.x += p.vx + Math.sin(t / 1600 + p.fase) * 0.08;
+                    p.y += p.vy;
+                    if (p.y < -4) { p.y = altura + 4; p.x = Math.random() * largura; }
+                    if (p.x < -4) p.x = largura + 4;
+                    if (p.x > largura + 4) p.x = -4;
+                    var alfa = p.brilho * (0.65 + 0.35 * Math.sin(t / 900 + p.fase));
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = 'rgba(' + p.cor + ',' + alfa.toFixed(3) + ')';
+                    ctx.fill();
+                }
+                if (rodando) raf = requestAnimationFrame(desenhar);
+            }
+            function ligar() {
+                if (rodando || !visivel || document.hidden) return;
+                rodando = true;
+                raf = requestAnimationFrame(desenhar);
+            }
+            function desligar() {
+                rodando = false;
+                if (raf) cancelAnimationFrame(raf);
+                raf = null;
+            }
+            dimensionar();
+            ligar();
+            var redimensionar;
+            window.addEventListener('resize', function () {
+                clearTimeout(redimensionar);
+                redimensionar = setTimeout(dimensionar, 200);
+            });
+            if ('IntersectionObserver' in window) {
+                new IntersectionObserver(function (entradas) {
+                    visivel = entradas[0].isIntersecting;
+                    if (visivel) ligar(); else desligar();
+                }).observe(home);
+            }
+            document.addEventListener('visibilitychange', function () {
+                if (document.hidden) desligar(); else ligar();
+            });
+        })();
+    </script>
+
 </body>
 
 </html>
