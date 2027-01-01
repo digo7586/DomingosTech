@@ -88,7 +88,7 @@
                     <!-- Contador: embaixo da apresentação, em cima do Sobre mim -->
                     <div class="home-stats" data-aos="fade-up" data-aos-duration="2400">
                         <div class="home-stat">
-                            <strong>13</strong>
+                            <strong id="contador-projetos">10</strong>
                             <span>projetos</span>
                         </div>
                         <div class="home-stat">
@@ -493,6 +493,15 @@
             document.addEventListener('visibilitychange', function () {
                 if (document.hidden) desligar(); else ligar();
             });
+        })();
+    </script>
+    <script>
+        // Contador de projetos: conta os cards da lista para nunca ficar defasado.
+        (function () {
+            var contador = document.getElementById('contador-projetos');
+            if (!contador) return;
+            var total = document.querySelectorAll('#projects .cards .card').length;
+            if (total > 0) contador.textContent = total;
         })();
     </script>
 
